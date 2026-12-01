@@ -1,0 +1,15 @@
+Nama API: Short URL
+Kategori: TOOLS
+Endpoint URL: /api/tools/shorturl
+Method: POST
+Parameter: url (string, wajib) - link panjang yang mau dipendekin
+Contoh Request: {
+  "url": "https://example.com/artikel/panjang/sekali"
+}
+Contoh Response: {
+  "status": true,
+  "result": {
+    "short_url": "https://s.id/abc123"
+  }
+}
+Deskripsi: Pendekin URL panjang jadi link singkat.

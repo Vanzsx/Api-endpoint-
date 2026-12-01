@@ -1,0 +1,16 @@
+Nama API: YouTube Downloader
+Kategori: DOWNLOADER
+Endpoint URL: /api/downloader/youtube
+Method: GET
+Parameter: url (string, wajib) - link video YouTube
+format (string, opsional) - mp4 atau mp3
+Contoh Request: /api/downloader/youtube?url=https://youtu.be/abc123&format=mp4
+Contoh Response: {
+  "status": true,
+  "result": {
+    "title": "Contoh Video",
+    "quality": "720p",
+    "download_url": "https://cdn.example.com/dl/yt-720p.mp4"
+  }
+}
+Deskripsi: Download video atau audio dari YouTube.

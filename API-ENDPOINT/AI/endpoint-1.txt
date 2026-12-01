@@ -1,0 +1,16 @@
+Nama API: AI Chat
+Kategori: AI
+Endpoint URL: /api/ai/chat
+Method: POST
+Parameter: prompt (string, wajib) - pesan yang mau dikirim
+model (string, opsional) - model yang dipakai
+session_id (string, opsional) - id sesi biar nyambung
+Contoh Request: {
+  "prompt": "Bantuin bikinin caption jualan kopi",
+  "model": "gpt-4o-mini"
+}
+Contoh Response: {
+  "status": true,
+  "result": "Ngopi dulu biar hari makin jalan. Pesan sekarang, siap kirim!"
+}
+Deskripsi: Buat kirim pertanyaan atau perintah ke AI dan dapet balasan teks.

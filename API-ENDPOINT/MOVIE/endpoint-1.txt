@@ -1,0 +1,17 @@
+Nama API: Movie Search
+Kategori: MOVIE
+Endpoint URL: /api/movie/search
+Method: GET
+Parameter: q (string, wajib) - judul film
+Contoh Request: /api/movie/search?q=interstellar
+Contoh Response: {
+  "status": true,
+  "result": [
+    {
+      "title": "Interstellar",
+      "year": 2014,
+      "rating": 8.7
+    }
+  ]
+}
+Deskripsi: Cari film berdasarkan judul.

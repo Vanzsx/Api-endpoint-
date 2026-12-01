@@ -1,0 +1,16 @@
+Nama API: Instagram Downloader
+Kategori: DOWNLOADER
+Endpoint URL: /api/downloader/instagram
+Method: GET
+Parameter: url (string, wajib) - link post/reel Instagram
+Contoh Request: /api/downloader/instagram?url=https://www.instagram.com/reel/abc123/
+Contoh Response: {
+  "status": true,
+  "result": {
+    "type": "reel",
+    "media": [
+      "https://cdn.example.com/dl/ig.mp4"
+    ]
+  }
+}
+Deskripsi: Ambil media dari post atau reel Instagram.

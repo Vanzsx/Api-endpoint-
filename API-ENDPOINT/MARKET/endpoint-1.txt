@@ -1,0 +1,15 @@
+Nama API: Cek Harga Crypto
+Kategori: MARKET
+Endpoint URL: /api/market/crypto
+Method: GET
+Parameter: symbol (string, wajib) - simbol coin, contoh BTC
+Contoh Request: /api/market/crypto?symbol=BTC
+Contoh Response: {
+  "status": true,
+  "result": {
+    "symbol": "BTC",
+    "price_usd": 67500,
+    "change_24h": "-1.2%"
+  }
+}
+Deskripsi: Cek harga crypto terbaru.

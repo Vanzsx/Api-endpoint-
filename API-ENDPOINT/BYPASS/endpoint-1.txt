@@ -1,0 +1,13 @@
+Nama API: Bypass Shortlink
+Kategori: BYPASS
+Endpoint URL: /api/bypass/shortlink
+Method: GET
+Parameter: url (string, wajib) - link shortener yang mau dilewati
+Contoh Request: /api/bypass/shortlink?url=https://contoh.link/abc123
+Contoh Response: {
+  "status": true,
+  "result": {
+    "original_url": "https://tujuan.example/file.zip"
+  }
+}
+Deskripsi: Ambil link tujuan dari shortlink.

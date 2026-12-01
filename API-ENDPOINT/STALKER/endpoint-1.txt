@@ -1,0 +1,16 @@
+Nama API: GitHub Stalk
+Kategori: STALKER
+Endpoint URL: /api/stalker/github
+Method: GET
+Parameter: username (string, wajib) - username GitHub
+Contoh Request: /api/stalker/github?username=torvalds
+Contoh Response: {
+  "status": true,
+  "result": {
+    "username": "torvalds",
+    "name": "Linus Torvalds",
+    "public_repos": 7,
+    "followers": 200000
+  }
+}
+Deskripsi: Ambil info profil GitHub dari username.

@@ -1,0 +1,16 @@
+Nama API: NSFW Check
+Kategori: NSFW
+Endpoint URL: /api/nsfw/check
+Method: POST
+Parameter: image (file/url, wajib) - gambar yang mau dicek
+Contoh Request: {
+  "image": "https://cdn.example.com/input/sample.jpg"
+}
+Contoh Response: {
+  "status": true,
+  "result": {
+    "nsfw": false,
+    "score": 0.03
+  }
+}
+Deskripsi: Cek apakah gambar mengandung konten sensitif.

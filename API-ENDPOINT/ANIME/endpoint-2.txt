@@ -1,0 +1,16 @@
+Nama API: Anime Detail
+Kategori: ANIME
+Endpoint URL: /api/anime/detail
+Method: GET
+Parameter: id (string, wajib) - id atau slug anime
+Contoh Request: /api/anime/detail?id=naruto
+Contoh Response: {
+  "status": true,
+  "result": {
+    "title": "Naruto",
+    "status": "Finished",
+    "score": 7.9,
+    "synopsis": "Cerita tentang ninja muda dari Konoha."
+  }
+}
+Deskripsi: Ambil detail lengkap dari satu anime.

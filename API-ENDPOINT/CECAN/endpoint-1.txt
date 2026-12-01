@@ -1,0 +1,13 @@
+Nama API: Random Cecan
+Kategori: CECAN
+Endpoint URL: /api/cecan/random
+Method: GET
+Parameter: type (string, opsional) - kategori gambar
+Contoh Request: /api/cecan/random?type=indonesia
+Contoh Response: {
+  "status": true,
+  "result": {
+    "url": "https://cdn.example.com/cecan/img-01.jpg"
+  }
+}
+Deskripsi: Ambil satu gambar random dari kategori cecan.

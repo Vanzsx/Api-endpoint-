@@ -1,0 +1,17 @@
+Nama API: AI Text To Speech
+Kategori: AI
+Endpoint URL: /api/ai/tts
+Method: POST
+Parameter: text (string, wajib) - teks yang mau diubah jadi suara
+voice (string, opsional) - jenis suara
+Contoh Request: {
+  "text": "Halo, pesanan kamu sudah diproses.",
+  "voice": "id-female"
+}
+Contoh Response: {
+  "status": true,
+  "result": {
+    "audio_url": "https://cdn.example.com/audio/tts-123.mp3"
+  }
+}
+Deskripsi: Ubah teks jadi file suara.

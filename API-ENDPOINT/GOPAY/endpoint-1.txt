@@ -1,0 +1,16 @@
+Nama API: GoPay Cek Nama
+Kategori: GOPAY
+Endpoint URL: /api/gopay/cek-nama
+Method: POST
+Parameter: phone (string, wajib) - nomor HP tujuan
+Contoh Request: {
+  "phone": "081234567890"
+}
+Contoh Response: {
+  "status": true,
+  "result": {
+    "phone": "081234567890",
+    "name": "BUDI S"
+  }
+}
+Deskripsi: Cek nama akun GoPay dari nomor HP.

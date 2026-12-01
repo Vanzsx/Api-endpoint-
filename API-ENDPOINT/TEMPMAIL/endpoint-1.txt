@@ -1,0 +1,14 @@
+Nama API: Generate Temp Mail
+Kategori: TEMPMAIL
+Endpoint URL: /api/tempmail/generate
+Method: GET
+Parameter: -
+Contoh Request: /api/tempmail/generate
+Contoh Response: {
+  "status": true,
+  "result": {
+    "email": "random123@tempmail.example",
+    "expires_in": "10 menit"
+  }
+}
+Deskripsi: Bikin email sementara buat nerima pesan.

@@ -1,0 +1,19 @@
+Nama API: Sticker Maker
+Kategori: MAKER
+Endpoint URL: /api/maker/sticker
+Method: POST
+Parameter: image (file/url, wajib) - gambar sumber
+pack (string, opsional) - nama pack
+author (string, opsional) - nama author
+Contoh Request: {
+  "image": "https://cdn.example.com/input/foto.jpg",
+  "pack": "MyPack",
+  "author": "Vanzx"
+}
+Contoh Response: {
+  "status": true,
+  "result": {
+    "url": "https://cdn.example.com/output/sticker.webp"
+  }
+}
+Deskripsi: Bikin stiker dari gambar.

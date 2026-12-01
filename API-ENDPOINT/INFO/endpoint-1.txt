@@ -1,0 +1,15 @@
+Nama API: Info Server
+Kategori: INFO
+Endpoint URL: /api/info/server
+Method: GET
+Parameter: -
+Contoh Request: /api/info/server
+Contoh Response: {
+  "status": true,
+  "result": {
+    "uptime": "3d 4h",
+    "cpu": "12%",
+    "memory": "1.2GB / 4GB"
+  }
+}
+Deskripsi: Liat info singkat kondisi server.

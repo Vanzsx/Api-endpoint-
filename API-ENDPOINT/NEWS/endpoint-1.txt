@@ -1,0 +1,18 @@
+Nama API: Berita Terkini
+Kategori: NEWS
+Endpoint URL: /api/news/latest
+Method: GET
+Parameter: category (string, opsional) - kategori berita
+limit (number, opsional) - jumlah data
+Contoh Request: /api/news/latest?category=teknologi&limit=5
+Contoh Response: {
+  "status": true,
+  "result": [
+    {
+      "title": "Update AI terbaru",
+      "source": "Contoh News",
+      "url": "https://news.example.com/ai-update"
+    }
+  ]
+}
+Deskripsi: Ambil daftar berita terbaru.

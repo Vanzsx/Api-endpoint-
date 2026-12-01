@@ -1,0 +1,15 @@
+Nama API: TikTok Downloader
+Kategori: DOWNLOADER
+Endpoint URL: /api/downloader/tiktok
+Method: GET
+Parameter: url (string, wajib) - link video TikTok
+Contoh Request: /api/downloader/tiktok?url=https://www.tiktok.com/@user/video/123456
+Contoh Response: {
+  "status": true,
+  "result": {
+    "title": "Video TikTok",
+    "video": "https://cdn.example.com/dl/tiktok.mp4",
+    "audio": "https://cdn.example.com/dl/tiktok.mp3"
+  }
+}
+Deskripsi: Download video atau audio dari TikTok tanpa watermark.

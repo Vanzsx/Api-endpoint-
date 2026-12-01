@@ -1,0 +1,15 @@
+Nama API: Cek User
+Kategori: USER
+Endpoint URL: /api/user/check
+Method: GET
+Parameter: id (string, wajib) - id user
+Contoh Request: /api/user/check?id=usr_123
+Contoh Response: {
+  "status": true,
+  "result": {
+    "id": "usr_123",
+    "username": "vanzx",
+    "registered_at": "2026-01-10"
+  }
+}
+Deskripsi: Ambil data dasar user berdasarkan ID.

@@ -1,0 +1,15 @@
+Nama API: Remove Background
+Kategori: IMAGE
+Endpoint URL: /api/image/removebg
+Method: POST
+Parameter: image (file/url, wajib) - gambar yang mau diproses
+Contoh Request: {
+  "image": "https://cdn.example.com/input/foto.jpg"
+}
+Contoh Response: {
+  "status": true,
+  "result": {
+    "url": "https://cdn.example.com/output/foto-nobg.png"
+  }
+}
+Deskripsi: Hapus background dari gambar.

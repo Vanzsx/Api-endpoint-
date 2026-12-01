@@ -1,0 +1,14 @@
+Nama API: Premium Status
+Kategori: PREMIUM
+Endpoint URL: /api/premium/status
+Method: GET
+Parameter: apikey (string, wajib) - API key user
+Contoh Request: /api/premium/status?apikey=abc123
+Contoh Response: {
+  "status": true,
+  "result": {
+    "premium": true,
+    "expired": "2026-12-31"
+  }
+}
+Deskripsi: Cek status premium user berdasarkan API key.

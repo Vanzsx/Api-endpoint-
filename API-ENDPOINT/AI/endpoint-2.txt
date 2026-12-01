@@ -1,0 +1,17 @@
+Nama API: AI Image Generator
+Kategori: AI
+Endpoint URL: /api/ai/image
+Method: POST
+Parameter: prompt (string, wajib) - deskripsi gambar
+size (string, opsional) - ukuran gambar, default 1:1
+Contoh Request: {
+  "prompt": "kucing pake jaket denim, foto studio",
+  "size": "1024x1024"
+}
+Contoh Response: {
+  "status": true,
+  "result": {
+    "url": "https://cdn.example.com/ai/kucing-jaket.png"
+  }
+}
+Deskripsi: Bikin gambar dari teks prompt.
