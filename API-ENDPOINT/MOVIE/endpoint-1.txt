@@ -1,17 +1,35 @@
-Nama API: Movie Search
+Nama API: IDLIX Detail
 Kategori: MOVIE
-Endpoint URL: /api/movie/search
+Endpoint URL: https://api.theresav.eu/api/movie/idlix/detail
 Method: GET
-Parameter: q (string, wajib) - judul film
-Contoh Request: /api/movie/search?q=interstellar
-Contoh Response: {
+Parameter:
+- apikey (string, wajib, header): Your API key
+- id (string, wajib, query): Movie or series slug or ID
+- type (string, opsional, query): Type enum: movie, series
+- season (number, opsional, query): Season number (optional for series)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/movie/idlix/detail?id=contoh&type=movie&season=1" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
-  "result": [
-    {
-      "title": "Interstellar",
-      "year": 2014,
-      "rating": 8.7
-    }
-  ]
+  "result": {
+    "title": "Contoh Judul",
+    "synopsis": "Sinopsis contoh untuk ilustrasi dokumentasi.",
+    "thumbnail": "https://cdn.theresav.eu/example/thumb.jpg",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "status": "Ongoing",
+    "rating": 8.5,
+    "episodes": [
+      {
+        "episode": 1,
+        "title": "Episode 1",
+        "url": "https://theresav.eu/example/episode-1"
+      }
+    ]
+  }
 }
-Deskripsi: Cari film berdasarkan judul.
+Deskripsi: Get full metadata, synopsis, cast, and episodes for an IDLIX movie or TV series.

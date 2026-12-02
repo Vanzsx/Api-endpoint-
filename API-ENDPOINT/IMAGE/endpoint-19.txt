@@ -1,0 +1,21 @@
+Nama API: To Manga
+Kategori: IMAGE
+Endpoint URL: https://api.theresav.eu/api/image/tomanga
+Method: POST
+Parameter:
+- apikey (string, wajib, header): -
+- image (file, opsional, body): Image file (multipart/form-data) to convert to manga
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/image/tomanga" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/image-result.png",
+    "width": 1024,
+    "height": 1024
+  }
+}
+Deskripsi: Convert photos into black & white Japanese manga illustrations using Magic Hour AI.

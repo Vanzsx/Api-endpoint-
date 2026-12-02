@@ -1,0 +1,25 @@
+Nama API: Song AI (SongSynth)
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/songai
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- prompt (string, opsional, query): Song lyrics or prompt text (required when creating new song)
+- task_id (string, opsional, query): Task ID to check status
+- title (string, opsional, query): Title of the song
+- style (string, opsional, query): Music style / genre
+- gender (string, opsional, query): Vocal gender
+- recordingStyle (string, opsional, query): Recording style
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/songai?prompt=Halo&task_id=contoh-task-id&title=contoh&style=pop&gender=male&recordingStyle=studio" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Lagu",
+    "audio_url": "https://cdn.theresav.eu/example/song.mp3",
+    "duration": "00:30"
+  }
+}
+Deskripsi: Generate complete songs with AI vocals, music, cover image, and timed lyrics using asynchronous task_id.

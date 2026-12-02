@@ -1,0 +1,32 @@
+Nama API: Sfile Downloader
+Kategori: DOWNLOADER
+Endpoint URL: https://api.theresav.eu/api/download/sfile
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- url (string, wajib, query): Sfile.co share URL or File ID
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/download/sfile?url=%40%2Fpath%2Fto%2Ffile" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Video",
+    "thumbnail": "https://cdn.theresav.eu/example/thumb.jpg",
+    "duration": "00:30",
+    "downloads": [
+      {
+        "quality": "720p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/video-720p.mp4"
+      },
+      {
+        "quality": "1080p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/video-1080p.mp4"
+      }
+    ]
+  }
+}
+Deskripsi: Extract a direct CDN link to download Sfile.co files.

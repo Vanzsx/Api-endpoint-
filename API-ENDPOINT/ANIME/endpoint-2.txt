@@ -1,16 +1,33 @@
-Nama API: Anime Detail
+Nama API: AniBatch — Detail
 Kategori: ANIME
-Endpoint URL: /api/anime/detail
+Endpoint URL: https://api.theresav.eu/api/anime/anibatch/detail
 Method: GET
-Parameter: id (string, wajib) - id atau slug anime
-Contoh Request: /api/anime/detail?id=naruto
-Contoh Response: {
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- slug (string, wajib, query): Anime slug identifier or play URL
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/anime/anibatch/detail?slug=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
   "result": {
-    "title": "Naruto",
-    "status": "Finished",
-    "score": 7.9,
-    "synopsis": "Cerita tentang ninja muda dari Konoha."
+    "title": "Contoh Judul",
+    "synopsis": "Sinopsis contoh untuk ilustrasi dokumentasi.",
+    "thumbnail": "https://cdn.theresav.eu/example/thumb.jpg",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "status": "Ongoing",
+    "rating": 8.5,
+    "episodes": [
+      {
+        "episode": 1,
+        "title": "Episode 1",
+        "url": "https://theresav.eu/example/episode-1"
+      }
+    ]
   }
 }
-Deskripsi: Ambil detail lengkap dari satu anime.
+Deskripsi: Retrieve complete anime metadata, overview, and information from AniBatch.

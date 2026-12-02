@@ -1,0 +1,33 @@
+Nama API: Viu By Category
+Kategori: DRAMA
+Endpoint URL: https://api.theresav.eu/api/drama/viu/category
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- category (string, wajib, query): Category enum: Drama Korea, Variety Show Korea, Drama Cina, Drama Thailand, Film Korea, Film, Anime, Drama Indonesia, Drama Turki, Viu Original, Variety Show, Drama Korea Romantis, Dub Bahasa Indonesia
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/drama/viu/category?category=Drama+Korea" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "title": "Contoh Judul 1",
+      "slug": "contoh-judul-1",
+      "thumbnail": "https://cdn.theresav.eu/example/thumb-1.jpg",
+      "url": "https://theresav.eu/example/contoh-judul-1"
+    },
+    {
+      "title": "Contoh Judul 2",
+      "slug": "contoh-judul-2",
+      "thumbnail": "https://cdn.theresav.eu/example/thumb-2.jpg",
+      "url": "https://theresav.eu/example/contoh-judul-2"
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "total": 2
+  }
+}
+Deskripsi: Filter Viu series by genre or category enum (returns up to 70 items).

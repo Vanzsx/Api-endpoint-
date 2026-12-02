@@ -1,0 +1,20 @@
+Nama API: Email Validator
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/email/validator
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- email (string, wajib, query): The email address to validate and verify
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tools/email/validator?email=user%40example.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "email": "user@example.com",
+    "valid": true,
+    "reason": "Format email valid."
+  }
+}
+Deskripsi: Validate email format, verify DNS MX records, detect disposable domains, and verify mailbox deliverability via SMTP handshake.

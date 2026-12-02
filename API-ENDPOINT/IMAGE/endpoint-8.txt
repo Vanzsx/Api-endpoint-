@@ -1,0 +1,25 @@
+Nama API: Magic Hour AI Image Generator
+Kategori: IMAGE
+Endpoint URL: https://api.theresav.eu/api/image/magichour/generate
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key
+- prompt (string, wajib, query): Text prompt for image generation
+- aspect_ratio (string, opsional, query): Image aspect ratio (default: 16:9)
+- tool (string, opsional, query): Visual art style
+- model (string, opsional, query): AI model used (default: default)
+- resolution (string, opsional, query): Image resolution (default: auto)
+- image_count (string, opsional, query): Number of images to generate (default: 1)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/image/magichour/generate?prompt=Halo&aspect_ratio=16%3A9&tool=ai-photo-generator&model=default&resolution=auto&image_count=1" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/image-result.png",
+    "width": 1024,
+    "height": 1024
+  }
+}
+Deskripsi: Generate high-quality AI images from text prompt with customisable styles, aspect ratio, models (default, flux-schnell, flux-2-klein), and resolutions.

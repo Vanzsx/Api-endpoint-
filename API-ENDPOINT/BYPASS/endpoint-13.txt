@@ -1,0 +1,19 @@
+Nama API: Bypass MoneyBlink
+Kategori: BYPASS
+Endpoint URL: https://api.theresav.eu/api/bypass/moneyblink
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- url (string, wajib, query): MoneyBlink / Bahasteknologi shortener URL to bypass
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/bypass/moneyblink?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://example.com/target",
+    "bypassed": "https://example.com/file.zip"
+  }
+}
+Deskripsi: Bypass MoneyBlink / Bahasteknologi shortener links with multi-step token & CSRF verification.

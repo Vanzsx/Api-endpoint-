@@ -1,0 +1,19 @@
+Nama API: Cloudbooklet Chat
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/cloudbooklet
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- text (string, wajib, query): Prompt or query text
+- system (string, opsional, query): System prompt instructions
+- chatId (string, opsional, query): Chat session ID for conversational memory
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/cloudbooklet?text=Halo&system=contoh&chatId=contoh-session" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Interact with Cloudbooklet's AI with Dragonfly session support.

@@ -1,0 +1,17 @@
+Nama API: Maker Fake OVO Balance
+Kategori: MAKER
+Endpoint URL: https://api.theresav.eu/api/maker/fake/ovo
+Method: GET
+Parameter:
+- amount (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/maker/fake/ovo?amount=10000"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "balance": "Rp1.000.000",
+    "url": "https://cdn.theresav.eu/example/fake-balance.png"
+  }
+}
+Deskripsi: Generate fake OVO balance screenshot with custom balance amount.

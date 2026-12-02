@@ -1,0 +1,19 @@
+Nama API: Bypass SFL.gl
+Kategori: BYPASS
+Endpoint URL: https://api.theresav.eu/api/bypass/sfl
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- url (string, wajib, query): SFL.gl shortener URL to bypass
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/bypass/sfl?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://example.com/target",
+    "bypassed": "https://example.com/file.zip"
+  }
+}
+Deskripsi: Bypass SFL.gl URL shortener links automatically

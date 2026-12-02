@@ -1,0 +1,18 @@
+Nama API: Chat Espanol AI
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/espanol
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication.
+- text (string, wajib, query): The text prompt or question to send.
+- chatId (string, opsional, query): Session chat ID for conversation continuity.
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/espanol?text=Halo&chatId=contoh-session" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Chat Espanol AI with Dragonfly session support.

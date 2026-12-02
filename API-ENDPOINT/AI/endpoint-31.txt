@@ -1,0 +1,21 @@
+Nama API: Magic Hour AI Voice Generator
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/magichour/voice
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key.
+- prompt (string, wajib, query): Text to convert into speech (maximum 100 characters).
+- voice (string, opsional, query): Voice character / name choice (e.g. Morgan Freeman, Elon Musk, etc.).
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/magichour/voice?prompt=Halo&voice=Morgan+Freeman" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Lagu",
+    "audio_url": "https://cdn.theresav.eu/example/song.mp3",
+    "duration": "00:30"
+  }
+}
+Deskripsi: Generate realistic speech and celebrity/character voices from text prompt using Magic Hour AI.

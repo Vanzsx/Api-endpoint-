@@ -1,0 +1,19 @@
+Nama API: MiMo AI Multi-Model
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/mimo
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- text (string, wajib, query): Message or question for the AI
+- model (string, opsional, query): AI model selection (default: xiaomi/mimo-v2.5-pro, deepseek/deepseek-v4-flash, minimax/minimax-m2.5, qwen/qwen3.6-35b-a3b)
+- chatId (string, opsional, query): Session ID for multi-turn conversations
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/mimo?text=Halo&model=xiaomi%2Fmimo-v2.5-pro&chatId=contoh-session" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Chat with state-of-the-art AI models (Xiaomi MiMo, DeepSeek, MiniMax, Qwen) via MiMo AI with multi-turn conversation memory.

@@ -1,0 +1,18 @@
+Nama API: DeepSeek AI V4 Flash
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/deepseek/v4
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- text (string, wajib, query): Message or question for the AI
+- system (string, opsional, query): System role instructions for the AI (optional)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/deepseek/v4?text=Halo&system=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Chat with DeepSeek V4 Flash AI model featuring advanced thinking and reasoning.

@@ -1,0 +1,23 @@
+Nama API: Proxy Scraper
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/proxy
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- protocol (string, opsional, query): -
+- limit (string, opsional, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tools/proxy?protocol=all&limit=10" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "proxies": [
+      "1.2.3.4:8080",
+      "5.6.7.8:3128",
+      "9.10.11.12:80"
+    ]
+  }
+}
+Deskripsi: Retrieve a list of public proxies (HTTP, HTTPS, SOCKS4, SOCKS5) from multiple sources.

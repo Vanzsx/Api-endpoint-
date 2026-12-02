@@ -1,0 +1,25 @@
+Nama API: Mobile Legends Stalk
+Kategori: STALKER
+Endpoint URL: https://api.theresav.eu/api/stalk/mlbb
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- userId (string, wajib, query): -
+- serverId (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/stalk/mlbb?userId=contoh&serverId=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "username": "contohuser",
+    "name": "Contoh User",
+    "avatar": "https://cdn.theresav.eu/example/avatar.jpg",
+    "bio": "Contoh bio profil.",
+    "followers": 1234,
+    "following": 321,
+    "posts": 45
+  }
+}
+Deskripsi: Stalk MLBB profile, career stats, hero stats, match history, skin collection, and generated canvas poster.

@@ -1,0 +1,23 @@
+Nama API: To Spiderverse
+Kategori: IMAGE
+Endpoint URL: https://api.theresav.eu/api/image/tospiderverse
+Method: POST
+Parameter:
+- apikey (string, wajib, header): -
+- image (file, opsional, body): -
+- prompt (string, opsional, body): -
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/image/tospiderverse" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file" \
+  -F "prompt=Halo"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/image-result.png",
+    "width": 1024,
+    "height": 1024
+  }
+}
+Deskripsi: Convert photos into Spider-Man Across the Spider-Verse animation style.

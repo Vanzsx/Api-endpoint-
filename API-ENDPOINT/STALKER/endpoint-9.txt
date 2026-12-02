@@ -1,0 +1,24 @@
+Nama API: Telegram NFT Stalk
+Kategori: STALKER
+Endpoint URL: https://api.theresav.eu/api/stalk/tgnft
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- url (string, wajib, query): Telegram NFT gift link or slug (e.g. t.me/nft/ViceCream-19430 or ViceCream-19430)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/stalk/tgnft?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "username": "contohuser",
+    "name": "Contoh User",
+    "avatar": "https://cdn.theresav.eu/example/avatar.jpg",
+    "bio": "Contoh bio profil.",
+    "followers": 1234,
+    "following": 321,
+    "posts": 45
+  }
+}
+Deskripsi: Scrape and retrieve detailed information about Telegram NFT Gifts by URL or slug name.

@@ -1,0 +1,19 @@
+Nama API: Background Remover
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/removebg
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- image (file, opsional, body): Image file (jpg/png/webp) to remove the background from
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/tools/removebg" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/no-background.png"
+  }
+}
+Deskripsi: Automatically remove image backgrounds using Pixelcut AI.

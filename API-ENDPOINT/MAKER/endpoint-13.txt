@@ -1,0 +1,29 @@
+Nama API: iPhone Quote Chat (Pink Aesthetic)
+Kategori: MAKER
+Endpoint URL: https://api.theresav.eu/api/maker/iqc/pink
+Method: POST
+Parameter:
+- text (string, opsional, body): Caption or chat bubble text
+- image (file, opsional, body): Upload image file (multipart/form-data) or image URL
+- time (string, opsional, body): Status bar time (default: current time, e.g. 13.45)
+- bubble_time (string, opsional, body): Time inside chat bubble (default: same as time)
+- network (string, opsional, body): -
+- signal (string, opsional, body): -
+- battery (string, opsional, body): -
+- charging (string, opsional, body): -
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/maker/iqc/pink" \
+  -F "text=Halo" \
+  -F "image=@/path/to/file" \
+  -F "time=contoh" \
+  -F "bubble_time=contoh" \
+  -F "network=4G" \
+  -F "signal=0" \
+  -F "battery=contoh" \
+  -F "charging=true"
+Contoh Response:
+{
+  "status": true,
+  "result": "https://cdn.theresav.eu/example/maker-result.png"
+}
+Deskripsi: Generate iPhone WhatsApp/iMessage aesthetic pink quote chat with glassmorphism menu and custom status bar.

@@ -1,0 +1,20 @@
+Nama API: Shrinkme Link Shortener
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/shrinkme
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- url (string, wajib, query): -
+- alias (string, opsional, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tools/shrinkme?url=https%3A%2F%2Fexample.com&alias=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "longUrl": "https://example.com/link-panjang",
+    "shortUrl": "https://short.example/abc123"
+  }
+}
+Deskripsi: Shorten URL using Shrinkme.io

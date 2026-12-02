@@ -1,0 +1,24 @@
+Nama API: MangaDex — Chapters
+Kategori: MANGA
+Endpoint URL: https://api.theresav.eu/api/manga/mangadex/chapters
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- id (string, wajib, query): -
+- lang (string, opsional, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/manga/mangadex/chapters?id=contoh&lang=id" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "chapter": "Chapter 1",
+    "pages": [
+      "https://cdn.theresav.eu/example/page-1.jpg",
+      "https://cdn.theresav.eu/example/page-2.jpg"
+    ]
+  }
+}
+Deskripsi: Chapter list from MangaDex with language filters.

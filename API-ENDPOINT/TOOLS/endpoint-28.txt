@@ -1,0 +1,30 @@
+Nama API: Web2App APK & Project Builder
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/web2app
+Method: POST
+Parameter:
+- url (string, wajib, body): Website URL to convert (e.g. https://example.com)
+- icon (file, opsional, body): Custom launcher icon image file (PNG/JPEG multipart upload)
+- name (string, opsional, body): App name (default: derived from URL)
+- package (string, opsional, body): Android package name (e.g. com.example.app)
+- version (string, opsional, body): Version name (default: 1.0.0)
+- version_code (string, opsional, body): Version code integer (default: 1)
+- allow_http (string, opsional, body): Allow plain HTTP URLs (default: false)
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/tools/web2app" \
+  -F "url=https://example.com" \
+  -F "icon=@/path/to/file" \
+  -F "name=contoh" \
+  -F "package=contoh" \
+  -F "version=contoh" \
+  -F "version_code=contoh" \
+  -F "allow_http=contoh"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/app.apk",
+    "package": "com.example.app"
+  }
+}
+Deskripsi: Build an Android WebView APK and complete ready-to-build Android Studio project from any website URL with custom launcher icon.

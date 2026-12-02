@@ -1,0 +1,19 @@
+Nama API: Maker TikTok Quote Chat
+Kategori: MAKER
+Endpoint URL: https://api.theresav.eu/api/maker/tt/qc
+Method: POST
+Parameter:
+- text (string, wajib, body): Chat bubble message text
+- username (string, opsional, body): Account name (default: Ditzzx)
+- avatar (file, opsional, body): Upload avatar image file (multipart/form-data) or avatar URL
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/maker/tt/qc" \
+  -F "text=Halo" \
+  -F "username=username" \
+  -F "avatar=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": "https://cdn.theresav.eu/example/maker-result.png"
+}
+Deskripsi: Generate TikTok aesthetic direct message quote chat screenshot with custom avatar, username, and message.

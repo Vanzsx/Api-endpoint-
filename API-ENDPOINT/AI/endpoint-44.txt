@@ -1,0 +1,17 @@
+Nama API: TurboSeek AI
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/turboseek
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- text (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/turboseek?text=Halo" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Searches for an answer using TurboSeek AI.

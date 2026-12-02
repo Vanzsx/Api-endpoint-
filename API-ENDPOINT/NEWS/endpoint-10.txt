@@ -1,0 +1,29 @@
+Nama API: InfoPublik News
+Kategori: NEWS
+Endpoint URL: https://api.theresav.eu/api/news/infopublik
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- category (string, opsional, query): News category filter
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/news/infopublik?category=all" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "title": "Contoh Berita 1",
+      "link": "https://example.com/berita-1",
+      "published": "02 Desember 2026 10:00",
+      "thumbnail": "https://cdn.theresav.eu/example/news-1.jpg"
+    },
+    {
+      "title": "Contoh Berita 2",
+      "link": "https://example.com/berita-2",
+      "published": "02 Desember 2026 09:30",
+      "thumbnail": "https://cdn.theresav.eu/example/news-2.jpg"
+    }
+  ]
+}
+Deskripsi: Scrape and read official Indonesian national government news from InfoPublik (Kemkomdigi).

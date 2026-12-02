@@ -1,0 +1,25 @@
+Nama API: Pikwy — Web Screenshot
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/pikwy
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- url (string, wajib, query): Target website URL to capture (e.g. https://google.com)
+- full_page (string, opsional, query): Capture entire scrollable page height (default: true)
+- width (string, opsional, query): Browser viewport width in pixels (default: 1280)
+- height (string, opsional, query): Browser viewport height in pixels (default: 1200)
+- delay (string, opsional, query): Render wait delay in milliseconds (default: 3000)
+- format (string, opsional, query): Image format output: jpg or png (default: jpg)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tools/pikwy?url=https%3A%2F%2Fexample.com&full_page=contoh&width=512&height=512&delay=contoh&format=jpg" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/screenshot.png",
+    "width": 1280,
+    "height": 720
+  }
+}
+Deskripsi: Capture high-resolution website screenshots and renders via Pikwy.

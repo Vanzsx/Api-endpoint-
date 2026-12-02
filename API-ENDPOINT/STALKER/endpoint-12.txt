@@ -1,0 +1,24 @@
+Nama API: YouTube Stalk
+Kategori: STALKER
+Endpoint URL: https://api.theresav.eu/api/stalk/youtube
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- username (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/stalk/youtube?username=username" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "username": "contohuser",
+    "name": "Contoh User",
+    "avatar": "https://cdn.theresav.eu/example/avatar.jpg",
+    "bio": "Contoh bio profil.",
+    "followers": 1234,
+    "following": 321,
+    "posts": 45
+  }
+}
+Deskripsi: Stalk a YouTube channel to obtain channel metadata, subscribers, video count, avatar, and description.

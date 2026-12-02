@@ -1,0 +1,20 @@
+Nama API: GitHub Repository Downloader
+Kategori: DOWNLOADER
+Endpoint URL: https://api.theresav.eu/api/download/github
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- url (string, wajib, query): GitHub repository URL (e.g. https://github.com/owner/repo or https://github.com/owner/repo/tree/branch)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/download/github?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "repo": "user/repo",
+    "branch": "main",
+    "url": "https://cdn.theresav.eu/example/repo.zip"
+  }
+}
+Deskripsi: Download complete GitHub project source code archives as ZIP or TAR.GZ with comprehensive repository metadata.

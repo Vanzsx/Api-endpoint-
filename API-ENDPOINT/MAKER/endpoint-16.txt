@@ -1,0 +1,27 @@
+Nama API: Maker WhatsApp Quote Chat
+Kategori: MAKER
+Endpoint URL: https://api.theresav.eu/api/maker/wa/qc
+Method: POST
+Parameter:
+- text (string, opsional, body): Chat bubble message text (required if no image provided)
+- username (string, opsional, body): Account name (default: ~ Someone)
+- phone (string, opsional, body): Phone number (default: +62 838-2312-6543)
+- tag (string, opsional, body): Tag or bio below the name (optional)
+- avatar (file, opsional, body): Upload profile picture (multipart) or avatar URL
+- image (file, opsional, body): Upload message image (multipart) or image URL
+- mode (string, opsional, body): Display theme dark or light (default: dark)
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/maker/wa/qc" \
+  -F "text=Halo" \
+  -F "username=username" \
+  -F "phone=08123456789" \
+  -F "tag=contoh" \
+  -F "avatar=@/path/to/file" \
+  -F "image=@/path/to/file" \
+  -F "mode=dark"
+Contoh Response:
+{
+  "status": true,
+  "result": "https://cdn.theresav.eu/example/maker-result.png"
+}
+Deskripsi: Generate WhatsApp style quote chat bubble screenshot with custom profile picture, username, phone, and media.

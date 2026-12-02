@@ -1,0 +1,24 @@
+Nama API: GoPay & QRIS Order Refunder
+Kategori: GOPAY
+Endpoint URL: https://api.theresav.eu/api/gopay/refund
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- ref_no (string, wajib, body): Transaction reference ID
+- amount (number, opsional, body): Refund amount (optional, defaults to full nominal)
+- reason (string, opsional, body): Refund reason
+- server_key (string, opsional, body): Midtrans Server Key (optional if connected via /gopay/otp)
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/gopay/refund" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"ref_no": "contoh-ref", "amount": 10000, "reason": "contoh", "server_key": "contoh"}'
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "ref_no": "contoh-ref",
+    "status": "refunded"
+  }
+}
+Deskripsi: Refund a settled or completed QRIS/GoPay transaction directly at the acquirer using Midtrans Server Key.

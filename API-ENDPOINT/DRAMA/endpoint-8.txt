@@ -1,0 +1,33 @@
+Nama API: DramaBox Categories
+Kategori: DRAMA
+Endpoint URL: https://api.theresav.eu/api/drama/dramabox/categories
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- lang (string, opsional, query): Content language code (default: en)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/drama/dramabox/categories?lang=en" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "synopsis": "Sinopsis contoh untuk ilustrasi dokumentasi.",
+    "thumbnail": "https://cdn.theresav.eu/example/thumb.jpg",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "status": "Ongoing",
+    "rating": 8.5,
+    "episodes": [
+      {
+        "episode": 1,
+        "title": "Episode 1",
+        "url": "https://theresav.eu/example/episode-1"
+      }
+    ]
+  }
+}
+Deskripsi: Retrieve the list of available drama genres and categories from DramaBox.

@@ -1,0 +1,22 @@
+Nama API: TempMail Org Read Message
+Kategori: TEMPMAIL
+Endpoint URL: https://api.theresav.eu/api/tempmail/tempmail/org/message
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- token (string, wajib, query): Access token returned when creating the mailbox
+- id (string, wajib, query): Message ID from inbox
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tempmail/tempmail/org/message?token=contoh&id=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "from": "pengirim@example.com",
+    "subject": "Contoh Subjek Email",
+    "body": "Ini contoh isi pesan email.",
+    "received_at": "02 Desember 2026 10:00"
+  }
+}
+Deskripsi: Retrieve full body text, HTML, and attachments of a message from Temp-Mail by ID.

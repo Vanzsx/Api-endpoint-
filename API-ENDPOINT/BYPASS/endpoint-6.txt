@@ -1,0 +1,19 @@
+Nama API: Bypass Delta
+Kategori: BYPASS
+Endpoint URL: https://api.theresav.eu/api/bypass/delta
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- url (string, wajib, query): Delta / PlatoRelay URL to bypass
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/bypass/delta?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://example.com/target",
+    "bypassed": "https://example.com/file.zip"
+  }
+}
+Deskripsi: Get key from Platorelay / Platoboost URL

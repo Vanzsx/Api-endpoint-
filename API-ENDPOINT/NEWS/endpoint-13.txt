@@ -1,0 +1,28 @@
+Nama API: Kemenpora News (Ministry of Youth and Sports)
+Kategori: NEWS
+Endpoint URL: https://api.theresav.eu/api/news/kemenpora
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/news/kemenpora" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "title": "Contoh Berita 1",
+      "link": "https://example.com/berita-1",
+      "published": "02 Desember 2026 10:00",
+      "thumbnail": "https://cdn.theresav.eu/example/news-1.jpg"
+    },
+    {
+      "title": "Contoh Berita 2",
+      "link": "https://example.com/berita-2",
+      "published": "02 Desember 2026 09:30",
+      "thumbnail": "https://cdn.theresav.eu/example/news-2.jpg"
+    }
+  ]
+}
+Deskripsi: Scrape official sports, athlete, and youth news from the Ministry of Youth and Sports RI (Kemenpora). Automatically retrieves 5 pages.

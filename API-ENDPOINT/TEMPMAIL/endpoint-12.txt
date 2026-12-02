@@ -1,0 +1,21 @@
+Nama API: Mailbin Inbox Messages
+Kategori: TEMPMAIL
+Endpoint URL: https://api.theresav.eu/api/tempmail/mailbin/inbox
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- email (string, wajib, query): Temporary email address
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tempmail/mailbin/inbox?email=user%40example.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "from": "pengirim@example.com",
+    "subject": "Contoh Subjek Email",
+    "body": "Ini contoh isi pesan email.",
+    "received_at": "02 Desember 2026 10:00"
+  }
+}
+Deskripsi: Check and retrieve received emails and OTP messages for a temporary mailbox.

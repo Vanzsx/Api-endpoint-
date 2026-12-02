@@ -1,0 +1,18 @@
+Nama API: LangChain Docs AI Chat
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/langchain
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication.
+- text (string, wajib, query): Message to send to the AI.
+- threadId (string, opsional, query): Conversation thread ID to continue a session.
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/langchain?text=Halo&threadId=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Chat with LangChain Docs Agent AI (powered by Gemini 3.1 Flash Lite).

@@ -1,0 +1,40 @@
+Nama API: IDLIX Stream & Resolve
+Kategori: MOVIE
+Endpoint URL: https://api.theresav.eu/api/movie/idlix/stream
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- id (string, wajib, query): Movie/series title, query, or UUID
+- season (number, opsional, query): Season number (optional)
+- episode (number, opsional, query): Episode number (optional)
+- quality (string, opsional, query): Quality enum: 360p, 480p, 720p, 1080p
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/movie/idlix/stream?id=contoh&season=1&episode=1&quality=360p" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "episode": "Episode 1",
+    "streams": [
+      {
+        "quality": "720p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-720p.mp4"
+      },
+      {
+        "quality": "1080p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-1080p.mp4"
+      }
+    ],
+    "downloads": [
+      {
+        "quality": "720p",
+        "url": "https://cdn.theresav.eu/example/download-720p.mp4"
+      }
+    ]
+  }
+}
+Deskripsi: Resolve streaming URL (m3u8), qualities (360p, 480p, 720p, 1080p), and subtitles for IDLIX movie or series episode.

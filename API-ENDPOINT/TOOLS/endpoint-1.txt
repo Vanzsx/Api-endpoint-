@@ -1,15 +1,21 @@
-Nama API: Short URL
+Nama API: Bicolink URL Shortener
 Kategori: TOOLS
-Endpoint URL: /api/tools/shorturl
-Method: POST
-Parameter: url (string, wajib) - link panjang yang mau dipendekin
-Contoh Request: {
-  "url": "https://example.com/artikel/panjang/sekali"
-}
-Contoh Response: {
+Endpoint URL: https://api.theresav.eu/api/tools/bicolink
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- url (string, wajib, query): -
+- alias (string, opsional, query): -
+- type (string, opsional, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tools/bicolink?url=https%3A%2F%2Fexample.com&alias=contoh&type=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
   "result": {
-    "short_url": "https://s.id/abc123"
+    "longUrl": "https://example.com/link-panjang",
+    "shortUrl": "https://short.example/abc123"
   }
 }
-Deskripsi: Pendekin URL panjang jadi link singkat.
+Deskripsi: Shorten URL using Bicolink.com

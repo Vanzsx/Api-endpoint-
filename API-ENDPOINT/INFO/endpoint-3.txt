@@ -1,0 +1,18 @@
+Nama API: Song AI Task Info
+Kategori: INFO
+Endpoint URL: https://api.theresav.eu/api/info/songai
+Method: GET
+Parameter:
+- task_id (string, wajib, query): Task ID returned from /ai/songai
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/info/songai?task_id=contoh-task-id"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "task_id": "contoh-task-id",
+    "status": "completed",
+    "url": "https://cdn.theresav.eu/example/result.mp3"
+  }
+}
+Deskripsi: Check the status and result of a Song AI generation task using task_id (no apikey required).

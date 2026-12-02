@@ -1,0 +1,18 @@
+Nama API: Server Status
+Kategori: INFO
+Endpoint URL: https://api.theresav.eu/api/info/status
+Method: GET
+Parameter:
+- (tidak ada parameter)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/info/status"
+Contoh Response:
+{
+  "status": true,
+  "server": {
+    "name": "Theresa API",
+    "version": "1.0.0",
+    "uptime": "1h 28m 6s"
+  }
+}
+Deskripsi: Server status information, VPS specifications, domain, database size, total endpoints, user statistics, and AI account pool status.

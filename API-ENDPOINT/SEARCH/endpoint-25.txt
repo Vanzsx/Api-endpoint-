@@ -1,0 +1,29 @@
+Nama API: Telegram Group Search (telegroup)
+Kategori: SEARCH
+Endpoint URL: https://api.theresav.eu/api/search/telegroup
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- query (string, opsional, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/search/telegroup?query=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "title": "Contoh Hasil 1",
+      "url": "https://example.com/hasil-1",
+      "thumbnail": "https://cdn.theresav.eu/example/hasil-1.jpg",
+      "description": "Deskripsi contoh hasil pencarian."
+    },
+    {
+      "title": "Contoh Hasil 2",
+      "url": "https://example.com/hasil-2",
+      "thumbnail": "https://cdn.theresav.eu/example/hasil-2.jpg",
+      "description": "Deskripsi contoh hasil pencarian."
+    }
+  ]
+}
+Deskripsi: Search top public Telegram groups and channels via Combot.

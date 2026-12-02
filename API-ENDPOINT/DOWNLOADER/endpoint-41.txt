@@ -1,0 +1,33 @@
+Nama API: YouTube Video Downloader (ytmp4)
+Kategori: DOWNLOADER
+Endpoint URL: https://api.theresav.eu/api/download/ytmp4
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- url (string, wajib, query): -
+- resolution (string, opsional, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/download/ytmp4?url=https%3A%2F%2Fexample.com&resolution=360" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Video",
+    "thumbnail": "https://cdn.theresav.eu/example/thumb.jpg",
+    "duration": "00:30",
+    "downloads": [
+      {
+        "quality": "720p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/video-720p.mp4"
+      },
+      {
+        "quality": "1080p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/video-1080p.mp4"
+      }
+    ]
+  }
+}
+Deskripsi: Download YouTube videos via VidsSave direct short stream without server-side downloading.

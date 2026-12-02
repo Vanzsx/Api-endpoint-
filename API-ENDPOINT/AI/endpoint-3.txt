@@ -1,17 +1,20 @@
-Nama API: AI Text To Speech
+Nama API: AI Bota
 Kategori: AI
-Endpoint URL: /api/ai/tts
-Method: POST
-Parameter: text (string, wajib) - teks yang mau diubah jadi suara
-voice (string, opsional) - jenis suara
-Contoh Request: {
-  "text": "Halo, pesanan kamu sudah diproses.",
-  "voice": "id-female"
-}
-Contoh Response: {
+Endpoint URL: https://api.theresav.eu/api/ai/bota
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- text (string, wajib, query): Message or question for Bota AI
+- sessionId (string, opsional, query): Session ID for multi-turn chat (optional)
+- webSearch (string, opsional, query): Enable web search for real-time information (default: false)
+- model (string, opsional, query): Bota AI model (default: default-model)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/bota?text=Halo&sessionId=contoh-session&webSearch=true&model=default-model" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
-  "result": {
-    "audio_url": "https://cdn.example.com/audio/tts-123.mp3"
-  }
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
 }
-Deskripsi: Ubah teks jadi file suara.
+Deskripsi: Bota.chat multi-turn conversational AI with web search and Dragonfly session support.

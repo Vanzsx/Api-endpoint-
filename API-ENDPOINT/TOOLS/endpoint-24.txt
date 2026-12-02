@@ -1,0 +1,22 @@
+Nama API: Upload — Cloud Storage
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/upload
+Method: POST
+Parameter:
+- apikey (string, wajib, header): API Key for authentication.
+- file (file, opsional, body): File to upload (multipart/form-data, max 50MB)
+- url (string, opsional, body): Direct URL of a file to download and upload (max 50MB)
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/tools/upload" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "file=@/path/to/file" \
+  -F "url=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/file.zip",
+    "id": "a1b2"
+  }
+}
+Deskripsi: Upload files or media up to 50MB and receive a short direct permanent URL (e.g. api.theresav.eu/xxxx.mp4).

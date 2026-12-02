@@ -1,0 +1,19 @@
+Nama API: Read QR Code
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/readqr
+Method: POST
+Parameter:
+- apikey (string, wajib, header): -
+- image (file, opsional, body): Uploaded QR image file
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/tools/readqr" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "text": "https://example.com"
+  }
+}
+Deskripsi: Decode and read QR Code payload from an uploaded image file (multipart/form-data).

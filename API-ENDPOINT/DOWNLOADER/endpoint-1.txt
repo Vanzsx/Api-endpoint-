@@ -1,15 +1,32 @@
-Nama API: TikTok Downloader
+Nama API: AIO Downloader
 Kategori: DOWNLOADER
-Endpoint URL: /api/downloader/tiktok
+Endpoint URL: https://api.theresav.eu/api/download/aio
 Method: GET
-Parameter: url (string, wajib) - link video TikTok
-Contoh Request: /api/downloader/tiktok?url=https://www.tiktok.com/@user/video/123456
-Contoh Response: {
+Parameter:
+- apikey (string, wajib, header): -
+- url (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/download/aio?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
   "result": {
-    "title": "Video TikTok",
-    "video": "https://cdn.example.com/dl/tiktok.mp4",
-    "audio": "https://cdn.example.com/dl/tiktok.mp3"
+    "title": "Contoh Video",
+    "thumbnail": "https://cdn.theresav.eu/example/thumb.jpg",
+    "duration": "00:30",
+    "downloads": [
+      {
+        "quality": "720p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/video-720p.mp4"
+      },
+      {
+        "quality": "1080p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/video-1080p.mp4"
+      }
+    ]
   }
 }
-Deskripsi: Download video atau audio dari TikTok tanpa watermark.
+Deskripsi: Download videos/music from TikTok, YouTube, FB, IG, etc (Powered by J2Download).

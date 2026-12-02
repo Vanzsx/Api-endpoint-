@@ -1,0 +1,40 @@
+Nama API: DramaBox Stream
+Kategori: DRAMA
+Endpoint URL: https://api.theresav.eu/api/drama/dramabox/stream
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- bookId (string, wajib, query): DramaBox drama ID (e.g. 42000030304) or share link
+- episode (string, opsional, query): Episode number (default: 1) or chapter ID
+- format (string, opsional, query): Video stream format (mp4 or m3u8, default: mp4)
+- lang (string, opsional, query): Content language code (default: en)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/drama/dramabox/stream?bookId=contoh&episode=1&format=mp4&lang=en" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "episode": "Episode 1",
+    "streams": [
+      {
+        "quality": "720p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-720p.mp4"
+      },
+      {
+        "quality": "1080p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-1080p.mp4"
+      }
+    ],
+    "downloads": [
+      {
+        "quality": "720p",
+        "url": "https://cdn.theresav.eu/example/download-720p.mp4"
+      }
+    ]
+  }
+}
+Deskripsi: Obtain direct video playback and download URLs for a specific drama episode.

@@ -1,0 +1,22 @@
+Nama API: GPT-4o (Image Support)
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/gpt
+Method: POST
+Parameter:
+- apikey (string, wajib, header): API Key for authentication.
+- text (string, opsional, body): Prompt text or question to send.
+- image (file, opsional, body): Image file, buffer, base64 string, or image URL for vision processing.
+- chatId (string, opsional, body): Session chat ID for conversation continuity.
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/ai/gpt" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "text=Halo" \
+  -F "image=@/path/to/file" \
+  -F "chatId=contoh-session"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Chat with GPT-4o Mini supporting text and image input with Dragonfly session cache.

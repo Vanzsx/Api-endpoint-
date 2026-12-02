@@ -1,0 +1,16 @@
+Nama API: Emoji to GIF Maker
+Kategori: MAKER
+Endpoint URL: https://api.theresav.eu/api/maker/emojitogif
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- emoji (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/maker/emojitogif?emoji=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": "https://cdn.theresav.eu/example/maker-result.png"
+}
+Deskripsi: Convert standard emojis into animated Google Noto 3D GIF / WebP stickers.

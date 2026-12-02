@@ -1,0 +1,17 @@
+Nama API: iPhone Quote Chat (IQC)
+Kategori: MAKER
+Endpoint URL: https://api.theresav.eu/api/maker/iqc
+Method: GET
+Parameter:
+- text (string, wajib, query): Main message inside the chat bubble
+- time (string, opsional, query): Message timestamp (e.g. 12:30, default: current server time)
+- reply_name (string, opsional, query): Sender name of the replied message
+- reply_text (string, opsional, query): Content of the replied message
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/maker/iqc?text=Halo&time=contoh&reply_name=contoh&reply_text=contoh"
+Contoh Response:
+{
+  "status": true,
+  "result": "https://cdn.theresav.eu/example/maker-result.png"
+}
+Deskripsi: Generate realistic iPhone WhatsApp / iMessage style quote chat images with reaction bar.

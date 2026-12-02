@@ -1,0 +1,26 @@
+Nama API: Deep Nudes
+Kategori: NSFW
+Endpoint URL: https://api.theresav.eu/api/nsfw/deepnudes
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API Key
+- image (file, opsional, body): Image file (jpg/png/webp) to be processed
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/nsfw/deepnudes" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "title": "Contoh Gambar 1",
+      "url": "https://cdn.theresav.eu/example/gambar-1.jpg"
+    },
+    {
+      "title": "Contoh Gambar 2",
+      "url": "https://cdn.theresav.eu/example/gambar-2.jpg"
+    }
+  ]
+}
+Deskripsi: Generate deep-nudes image from uploaded photo (Premium Plan Only)

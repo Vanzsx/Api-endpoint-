@@ -1,0 +1,29 @@
+Nama API: Lens Vision Chat
+Kategori: SEARCH
+Endpoint URL: https://api.theresav.eu/api/search/lens/chat
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- message (string, wajib, query): Your question or prompt
+- image (string, opsional, query): Image URL or base64 (optional)
+- lang (string, opsional, query): Language enum: id, en, ms, ja, zh, de, es, fr
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/search/lens/chat?message=Halo&image=contoh&lang=id" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "description": "Contoh deskripsi objek yang terdeteksi pada gambar.",
+    "objects": [
+      "sepatu",
+      "tas",
+      "baju"
+    ],
+    "matches": [
+      "https://example.com/produk-1",
+      "https://example.com/produk-2"
+    ]
+  }
+}
+Deskripsi: Multimodal AI conversation to ask questions and discuss features of an image.

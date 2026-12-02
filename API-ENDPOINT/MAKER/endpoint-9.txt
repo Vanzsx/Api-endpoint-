@@ -1,0 +1,21 @@
+Nama API: Maker Fake Mobile Legends Card
+Kategori: MAKER
+Endpoint URL: https://api.theresav.eu/api/maker/fake/ml
+Method: POST
+Parameter:
+- avatar (file, opsional, body): Upload avatar image file (multipart/form-data) or image URL
+- username (string, opsional, body): Account name (default: Player)
+- rank (string, opsional, body): -
+- border (string, opsional, body): -
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/maker/fake/ml" \
+  -F "avatar=@/path/to/file" \
+  -F "username=username" \
+  -F "rank=epic" \
+  -F "border=0"
+Contoh Response:
+{
+  "status": true,
+  "result": "https://cdn.theresav.eu/example/maker-result.png"
+}
+Deskripsi: Generate custom Mobile Legends profile card with avatar upload, username, rank, and border.

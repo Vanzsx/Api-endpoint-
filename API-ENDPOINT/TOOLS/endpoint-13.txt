@@ -1,0 +1,22 @@
+Nama API: Dynamic QRIS Generator
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/qris
+Method: POST
+Parameter:
+- apikey (string, wajib, header): -
+- amount (string, wajib, body): Payment amount (e.g. 10000)
+- image (file, opsional, body): Uploaded static QRIS image file
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/tools/qris" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "amount=10000" \
+  -F "image=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "qris": "00020101021226670016COM.GOOGLE.PAY...",
+    "url": "https://cdn.theresav.eu/example/qris.png"
+  }
+}
+Deskripsi: Convert static QRIS into dynamic QRIS with a specified amount.

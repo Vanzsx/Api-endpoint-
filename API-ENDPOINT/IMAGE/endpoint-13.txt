@@ -1,0 +1,21 @@
+Nama API: Phototune AI Watermark Remover
+Kategori: IMAGE
+Endpoint URL: https://api.theresav.eu/api/image/phototune
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- image (file, wajib, body): Image file from which to remove watermark
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/image/phototune" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/image-result.png",
+    "width": 1024,
+    "height": 1024
+  }
+}
+Deskripsi: Erase watermarks, stamps, and unwanted objects from images seamlessly with Phototune AI.

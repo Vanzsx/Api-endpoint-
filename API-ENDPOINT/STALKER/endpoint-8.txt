@@ -1,0 +1,24 @@
+Nama API: Telegram Profile Stalk
+Kategori: STALKER
+Endpoint URL: https://api.theresav.eu/api/stalk/telegram
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- username (string, wajib, query): Telegram username or profile link (e.g. durov or https://t.me/durov)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/stalk/telegram?username=%40%2Fpath%2Fto%2Ffile" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "username": "contohuser",
+    "name": "Contoh User",
+    "avatar": "https://cdn.theresav.eu/example/avatar.jpg",
+    "bio": "Contoh bio profil.",
+    "followers": 1234,
+    "following": 321,
+    "posts": 45
+  }
+}
+Deskripsi: Fetch Telegram user or channel public profile info (name, bio, avatar, label, flags) without MTProto sessions.

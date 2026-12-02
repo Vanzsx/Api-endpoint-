@@ -1,0 +1,23 @@
+Nama API: Pixelcut Uncrop
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/uncrop
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- image (file, opsional, body): Image file to uncrop (field: image)
+- width (string, opsional, body): Target uncrop width (default: 1024)
+- height (string, opsional, body): Target uncrop height (default: 1024)
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/tools/uncrop" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file" \
+  -F "width=512" \
+  -F "height=512"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/uncropped.png"
+  }
+}
+Deskripsi: Automatically uncrop and expand images using Pixelcut AI.

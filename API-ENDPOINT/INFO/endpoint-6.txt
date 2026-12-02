@@ -1,0 +1,18 @@
+Nama API: Wan AI Video Task Info
+Kategori: INFO
+Endpoint URL: https://api.theresav.eu/api/info/wan
+Method: GET
+Parameter:
+- task_id (string, wajib, query): Task ID returned from /video/wan-fast
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/info/wan?task_id=contoh-task-id"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "task_id": "contoh-task-id",
+    "status": "completed",
+    "url": "https://cdn.theresav.eu/example/result.mp3"
+  }
+}
+Deskripsi: Check the status and result of a Wan-Fast AI video generation task using task_id (no apikey required).

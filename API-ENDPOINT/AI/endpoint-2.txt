@@ -1,17 +1,17 @@
-Nama API: AI Image Generator
+Nama API: Bible AI
 Kategori: AI
-Endpoint URL: /api/ai/image
-Method: POST
-Parameter: prompt (string, wajib) - deskripsi gambar
-size (string, opsional) - ukuran gambar, default 1:1
-Contoh Request: {
-  "prompt": "kucing pake jaket denim, foto studio",
-  "size": "1024x1024"
-}
-Contoh Response: {
+Endpoint URL: https://api.theresav.eu/api/ai/bible
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- text (string, wajib, query): Question or prompt for Bible AI
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/bible?text=Halo" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
-  "result": {
-    "url": "https://cdn.example.com/ai/kucing-jaket.png"
-  }
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
 }
-Deskripsi: Bikin gambar dari teks prompt.
+Deskripsi: Find Bible-based answers using Bible AI.

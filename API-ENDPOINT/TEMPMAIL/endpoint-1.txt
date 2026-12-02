@@ -1,14 +1,19 @@
-Nama API: Generate Temp Mail
+Nama API: Emailnator Create Email
 Kategori: TEMPMAIL
-Endpoint URL: /api/tempmail/generate
+Endpoint URL: https://api.theresav.eu/api/tempmail/emailnator/create
 Method: GET
-Parameter: -
-Contoh Request: /api/tempmail/generate
-Contoh Response: {
+Parameter:
+- apikey (string, wajib, header): -
+- id (string, opsional, query): Email type ID: 1 (Domain), 2 (Plus Gmail), 3 (Dot Gmail), 8 (Googlemail) - Optional
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tempmail/emailnator/create?id=1" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
   "result": {
-    "email": "random123@tempmail.example",
-    "expires_in": "10 menit"
+    "email": "contoh@mail.example",
+    "token": "contoh-token-123"
   }
 }
-Deskripsi: Bikin email sementara buat nerima pesan.
+Deskripsi: Create a temporary Emailnator email address (supports domain, gmail plus, gmail dot, and googlemail).

@@ -1,0 +1,26 @@
+Nama API: Shazam Audio Recognition
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/shazam/recognize
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- audio (file, wajib, body): Audio file upload
+- country (string, opsional, body): Country enum: ID, US, GB, SG, MY, JP, AU, CA, DE, FR
+- language (string, opsional, body): Language enum: id-ID, en-US, ms-MY, ja-JP, zh-CN, de-DE, fr-FR
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/tools/shazam/recognize" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "audio=@/path/to/file" \
+  -F "country=ID" \
+  -F "language=id-ID"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul Lagu",
+    "artist": "Artis Contoh",
+    "album": "Contoh Album",
+    "cover": "https://cdn.theresav.eu/example/cover.jpg"
+  }
+}
+Deskripsi: Identify any song by sound using Shazam audio fingerprint recognition (upload audio file).

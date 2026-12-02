@@ -1,0 +1,24 @@
+Nama API: Currency Converter
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/currency
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- amount (string, wajib, query): -
+- from (string, opsional, query): -
+- to (string, opsional, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tools/currency?amount=10000&from=contoh&to=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "from": "USD",
+    "to": "IDR",
+    "rate": 16000,
+    "amount": 10,
+    "result": 160000
+  }
+}
+Deskripsi: Convert currency with real-time exchange rates (IDR, EUR, USD, GBP, and 160+ currencies)

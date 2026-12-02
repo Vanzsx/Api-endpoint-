@@ -1,0 +1,36 @@
+Nama API: Vidio Live TV & Streaming
+Kategori: VIDIO
+Endpoint URL: https://api.theresav.eu/api/vidio/live
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/vidio/live" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "episode": "Episode 1",
+    "streams": [
+      {
+        "quality": "720p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-720p.mp4"
+      },
+      {
+        "quality": "1080p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-1080p.mp4"
+      }
+    ],
+    "downloads": [
+      {
+        "quality": "720p",
+        "url": "https://cdn.theresav.eu/example/download-720p.mp4"
+      }
+    ]
+  }
+}
+Deskripsi: Get all active live streaming channels and broadcasts from Vidio.com.

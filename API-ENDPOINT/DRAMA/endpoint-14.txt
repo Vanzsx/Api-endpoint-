@@ -1,0 +1,33 @@
+Nama API: DramaWave Detail & Episodes
+Kategori: DRAMA
+Endpoint URL: https://api.theresav.eu/api/drama/dramawave/detail
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- series_id (string, wajib, query): Series ID (e.g. key from feed or search)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/drama/dramawave/detail?series_id=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "synopsis": "Sinopsis contoh untuk ilustrasi dokumentasi.",
+    "thumbnail": "https://cdn.theresav.eu/example/thumb.jpg",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "status": "Ongoing",
+    "rating": 8.5,
+    "episodes": [
+      {
+        "episode": 1,
+        "title": "Episode 1",
+        "url": "https://theresav.eu/example/episode-1"
+      }
+    ]
+  }
+}
+Deskripsi: Get full metadata and episode catalog for a specific drama series.

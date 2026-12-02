@@ -1,0 +1,23 @@
+Nama API: Easy FaceSwap AI
+Kategori: IMAGE
+Endpoint URL: https://api.theresav.eu/api/image/faceswap
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- target (file, wajib, body): Target image file (body/model)
+- face (file, wajib, body): Face image file to swap onto target
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/image/faceswap" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "target=@/path/to/file" \
+  -F "face=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/image-result.png",
+    "width": 1024,
+    "height": 1024
+  }
+}
+Deskripsi: Swap face from a source face image onto a target model image using AI.

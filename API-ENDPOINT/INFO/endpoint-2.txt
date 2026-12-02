@@ -1,0 +1,21 @@
+Nama API: Indonesian Vehicle Plate & Samsat Lookup
+Kategori: INFO
+Endpoint URL: https://api.theresav.eu/api/info/cekplat
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- plate (string, wajib, query): Indonesian vehicle registration plate (e.g. B 1234 B, AB 5678 E, or DK 9999)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/info/cekplat?plate=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "plate": "B 1234 B",
+    "province": "DKI Jakarta",
+    "region": "Jakarta Pusat",
+    "samsat": "Samsat Jakarta Pusat"
+  }
+}
+Deskripsi: Verify Indonesian vehicle registration plate codes and determine the corresponding province, regency, and Samsat office.

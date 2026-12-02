@@ -1,16 +1,24 @@
-Nama API: GitHub Stalk
+Nama API: COC Stalk
 Kategori: STALKER
-Endpoint URL: /api/stalker/github
+Endpoint URL: https://api.theresav.eu/api/stalk/coc
 Method: GET
-Parameter: username (string, wajib) - username GitHub
-Contoh Request: /api/stalker/github?username=torvalds
-Contoh Response: {
+Parameter:
+- apikey (string, wajib, header): -
+- id (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/stalk/coc?id=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
   "result": {
-    "username": "torvalds",
-    "name": "Linus Torvalds",
-    "public_repos": 7,
-    "followers": 200000
+    "username": "contohuser",
+    "name": "Contoh User",
+    "avatar": "https://cdn.theresav.eu/example/avatar.jpg",
+    "bio": "Contoh bio profil.",
+    "followers": 1234,
+    "following": 321,
+    "posts": 45
   }
 }
-Deskripsi: Ambil info profil GitHub dari username.
+Deskripsi: Retrieve Clash of Clans player information and statistics.

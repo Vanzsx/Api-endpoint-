@@ -1,13 +1,19 @@
-Nama API: Bypass Shortlink
+Nama API: Bypass Adlinksumo
 Kategori: BYPASS
-Endpoint URL: /api/bypass/shortlink
+Endpoint URL: https://api.theresav.eu/api/bypass/adlinksumo
 Method: GET
-Parameter: url (string, wajib) - link shortener yang mau dilewati
-Contoh Request: /api/bypass/shortlink?url=https://contoh.link/abc123
-Contoh Response: {
+Parameter:
+- apikey (string, wajib, header): Your API key
+- url (string, wajib, query): Adlinksumo short URL to bypass
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/bypass/adlinksumo?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
   "result": {
-    "original_url": "https://tujuan.example/file.zip"
+    "url": "https://example.com/target",
+    "bypassed": "https://example.com/file.zip"
   }
 }
-Deskripsi: Ambil link tujuan dari shortlink.
+Deskripsi: Bypass Adlinksumo URL shortener links automatically

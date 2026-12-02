@@ -1,16 +1,18 @@
-Nama API: AI Chat
+Nama API: AI Algolia Agent Studio
 Kategori: AI
-Endpoint URL: /api/ai/chat
-Method: POST
-Parameter: prompt (string, wajib) - pesan yang mau dikirim
-model (string, opsional) - model yang dipakai
-session_id (string, opsional) - id sesi biar nyambung
-Contoh Request: {
-  "prompt": "Bantuin bikinin caption jualan kopi",
-  "model": "gpt-4o-mini"
-}
-Contoh Response: {
+Endpoint URL: https://api.theresav.eu/api/ai/algolia
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- text (string, wajib, query): Message or question for Algolia Agent Studio
+- sessionId (string, opsional, query): Session ID for multi-turn chat (optional)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/algolia?text=Halo&sessionId=contoh-session" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
-  "result": "Ngopi dulu biar hari makin jalan. Pesan sekarang, siap kirim!"
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
 }
-Deskripsi: Buat kirim pertanyaan atau perintah ke AI dan dapet balasan teks.
+Deskripsi: Conversational search and AI assistant powered by Algolia Agent Studio with multi-turn support and suggestions.

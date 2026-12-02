@@ -1,0 +1,24 @@
+Nama API: TikTok Stalk
+Kategori: STALKER
+Endpoint URL: https://api.theresav.eu/api/stalk/tiktok
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- username (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/stalk/tiktok?username=username" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "username": "contohuser",
+    "name": "Contoh User",
+    "avatar": "https://cdn.theresav.eu/example/avatar.jpg",
+    "bio": "Contoh bio profil.",
+    "followers": 1234,
+    "following": 321,
+    "posts": 45
+  }
+}
+Deskripsi: Inspect TikTok user profiles with comprehensive details: profile metadata, videos, reposts, favourites, stories, highlights, followers, and following.

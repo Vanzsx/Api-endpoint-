@@ -1,0 +1,18 @@
+Nama API: Unlimited AI Chat
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/unlimited
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- text (string, wajib, query): Your question or prompt
+- chatId (string, opsional, query): Session ID for multi-turn conversations
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/unlimited?text=Halo&chatId=contoh-session" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: AI Chat with reasoning model from unlimitedai.chat with Dragonfly session support.

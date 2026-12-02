@@ -1,0 +1,19 @@
+Nama API: Jateng Radio Live Stream & Now Playing
+Kategori: NEWS
+Endpoint URL: https://api.theresav.eu/api/news/jateng/radio
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/news/jateng/radio" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Radio Live",
+    "stream_url": "https://cdn.theresav.eu/example/radio.m3u8",
+    "now_playing": "Judul Lagu - Artis"
+  }
+}
+Deskripsi: Get live stream URL and real-time now-playing broadcast information from Jateng Radio (Central Java Provincial Government).

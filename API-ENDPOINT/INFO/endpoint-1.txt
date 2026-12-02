@@ -1,15 +1,19 @@
-Nama API: Info Server
+Nama API: Cek Gempa BMKG
 Kategori: INFO
-Endpoint URL: /api/info/server
+Endpoint URL: https://api.theresav.eu/api/info/cekgempa
 Method: GET
-Parameter: -
-Contoh Request: /api/info/server
-Contoh Response: {
+Parameter:
+- (tidak ada parameter)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/info/cekgempa"
+Contoh Response:
+{
   "status": true,
   "result": {
-    "uptime": "3d 4h",
-    "cpu": "12%",
-    "memory": "1.2GB / 4GB"
+    "magnitude": 5.2,
+    "depth": "10 km",
+    "location": "Contoh Lokasi, Indonesia",
+    "time": "02 Desember 2026 10:00 WIB"
   }
 }
-Deskripsi: Liat info singkat kondisi server.
+Deskripsi: Retrieve the latest earthquake monitoring data from BMKG Indonesia.

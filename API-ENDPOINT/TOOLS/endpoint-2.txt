@@ -1,0 +1,25 @@
+Nama API: Image Converter
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/convert/image
+Method: POST
+Parameter:
+- apikey (string, wajib, header): -
+- to (string, wajib, body): -
+- image (file, opsional, body): -
+- url (string, opsional, body): -
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/tools/convert/image" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "to=jpg" \
+  -F "image=@/path/to/file" \
+  -F "url=https://example.com"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/converted.webp",
+    "format": "webp",
+    "size": "120 KB"
+  }
+}
+Deskripsi: Convert image formats (PNG, JPG, WebP, PDF, etc.) using FreeConvert.

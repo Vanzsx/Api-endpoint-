@@ -1,0 +1,22 @@
+Nama API: GoBiz Verify OTP & Fetch Keys
+Kategori: GOPAY
+Endpoint URL: https://api.theresav.eu/api/gopay/otp
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- phone (string, wajib, body): Registered phone number
+- otp (string, wajib, body): OTP verification code (4-6 digits)
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/gopay/otp" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"phone": "08123456789", "otp": "contoh"}'
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "server_key": "SB-Mid-server-contoh",
+    "client_key": "SB-Mid-client-contoh"
+  }
+}
+Deskripsi: Verify GoBiz OTP code to retrieve merchant session, Midtrans Server Key, and NMID credentials.

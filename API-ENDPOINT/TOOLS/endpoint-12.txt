@@ -1,0 +1,29 @@
+Nama API: PVM Lua Obfuscator
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/pvm
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- code (string, wajib, body): Lua script source code or upload a .lua file
+- preset (string, opsional, body): Obfuscation strength preset (default: VeryMax)
+- luaVersion (string, opsional, body): Target Lua environment: Lua51 or LuaU (default: LuaU)
+- prettyPrint (boolean, opsional, body): Format output with indentation (default: false)
+- seed (integer, opsional, body): Custom seed number 1..2147483646 (default: random)
+- filename (string, opsional, body): Virtual filename passed to compiler (default: script.lua)
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/tools/pvm" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "code=@/path/to/file" \
+  -F "preset=Minify" \
+  -F "luaVersion=Lua51" \
+  -F "prettyPrint=True" \
+  -F "seed=1" \
+  -F "filename=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "code": "local x=1 -- contoh kode Lua ter-obfuscate"
+  }
+}
+Deskripsi: Protects and obfuscates Lua scripts using the Prometheus Virtual Machine (PVM) engine.

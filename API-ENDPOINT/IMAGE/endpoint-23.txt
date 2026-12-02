@@ -1,0 +1,23 @@
+Nama API: Wink AI Upscale
+Kategori: IMAGE
+Endpoint URL: https://api.theresav.eu/api/image/wink
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- image (file, wajib, body): Image file to upscale (multipart/form-data upload only)
+- mode (string, opsional, body): Upscale mode: 'hd' (default, 2x), 'ultra' (4x), 'uhd ai' (AI detail enhancement)
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/image/wink" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file" \
+  -F "mode=hd"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/image-result.png",
+    "width": 1024,
+    "height": 1024
+  }
+}
+Deskripsi: Upscale and enhance image resolution up to 4K / UHD using Wink AI (Meitu).

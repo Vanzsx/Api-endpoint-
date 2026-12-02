@@ -1,0 +1,21 @@
+Nama API: Cancel Transaction
+Kategori: USER
+Endpoint URL: https://api.theresav.eu/api/user/cancel
+Method: POST
+Parameter:
+- apikey (string, wajib, header): -
+- ref_no (string, wajib, body): Transaction Reference ID
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/user/cancel" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"ref_no": "contoh-ref"}'
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "ref_no": "contoh-ref",
+    "status": "cancelled"
+  }
+}
+Deskripsi: Cancel a pending transaction reference for bot and client integrations.

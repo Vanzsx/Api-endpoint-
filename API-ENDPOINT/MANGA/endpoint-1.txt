@@ -1,17 +1,23 @@
-Nama API: Manga Search
+Nama API: Cosmictoon — Download
 Kategori: MANGA
-Endpoint URL: /api/manga/search
+Endpoint URL: https://api.theresav.eu/api/manga/cosmictoon/download
 Method: GET
-Parameter: q (string, wajib) - judul manga
-Contoh Request: /api/manga/search?q=one piece
-Contoh Response: {
+Parameter:
+- apikey (string, wajib, header): -
+- url (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/manga/cosmictoon/download?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
-  "result": [
-    {
-      "title": "One Piece",
-      "chapter": 1112,
-      "status": "Ongoing"
-    }
-  ]
+  "result": {
+    "title": "Contoh Judul",
+    "chapter": "Chapter 1",
+    "pages": [
+      "https://cdn.theresav.eu/example/page-1.jpg",
+      "https://cdn.theresav.eu/example/page-2.jpg"
+    ]
+  }
 }
-Deskripsi: Cari manga berdasarkan judul.
+Deskripsi: Get all chapter reading images from CosmicScans (02.cosmicscans.to).

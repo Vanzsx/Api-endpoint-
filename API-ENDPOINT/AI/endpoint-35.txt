@@ -1,0 +1,26 @@
+Nama API: NoTrack AI
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/notrack
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- text (string, wajib, body): Prompt or message to submit to NoTrack AI
+- model (string, opsional, body): Model selection: 'C' (NoTrack, default), 'A' (Minimax), 'F' (Consensus), or 'B' (ChatGPT)
+- persona (string, opsional, body): Persona style: 'normal' (default), 'concise', 'detailed', or 'creative'
+- chat_id (string, opsional, body): Chat session ID for continuing an existing conversation
+- image (file, opsional, body): Upload file or image attachment (supports images, documents, txt, pdf, etc.)
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/ai/notrack" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "text=Halo" \
+  -F "model=C" \
+  -F "persona=normal" \
+  -F "chat_id=contoh" \
+  -F "image=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Chat with uncensored, direct, and unconstrained NoTrack AI assistant with file and image upload capabilities.

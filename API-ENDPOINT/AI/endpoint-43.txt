@@ -1,0 +1,18 @@
+Nama API: Tecuts AI
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/tecuts
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- text (string, wajib, query): -
+- chatId (string, opsional, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/tecuts?text=Halo&chatId=contoh-session" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Chat AI based on HuggingFace Tecuts Stream with Dragonfly session support.

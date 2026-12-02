@@ -1,0 +1,22 @@
+Nama API: Magic Hour AI Meme Generator
+Kategori: IMAGE
+Endpoint URL: https://api.theresav.eu/api/image/magichour/meme
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key
+- topic (string, wajib, query): Topic or storyline for the meme (e.g. 'When the code finally works')
+- template (string, opsional, query): Popular meme template used (default: 'Drake Hotline Bling')
+- search_web (string, opsional, query): Use web search for recent trend context (default: false)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/image/magichour/meme?topic=contoh&template=Drake+Hotline+Bling&search_web=true" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/image-result.png",
+    "width": 1024,
+    "height": 1024
+  }
+}
+Deskripsi: Generate viral & funny AI memes automatically by providing a topic and selecting a popular meme template.

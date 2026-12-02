@@ -1,0 +1,19 @@
+Nama API: Audio Transcribe
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/transcribe
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- audio (file, opsional, body): Audio file to transcribe
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/tools/transcribe" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "audio=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "text": "Ini contoh transkrip dari file audio."
+  }
+}
+Deskripsi: Convert audio files to text using AI speech recognition.

@@ -1,0 +1,21 @@
+Nama API: Lumi Art
+Kategori: IMAGE
+Endpoint URL: https://api.theresav.eu/api/image/lumiart
+Method: POST
+Parameter:
+- apikey (string, wajib, header): -
+- image (file, opsional, body): Face reference image file (multipart/form-data)
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/image/lumiart" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/image-result.png",
+    "width": 1024,
+    "height": 1024
+  }
+}
+Deskripsi: Generate triptych sky lantern festival artwork using Magic Hour AI.

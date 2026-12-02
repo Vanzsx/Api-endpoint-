@@ -1,0 +1,19 @@
+Nama API: Generator Email Create
+Kategori: TEMPMAIL
+Endpoint URL: https://api.theresav.eu/api/tempmail/generator/email/create
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- domain (string, opsional, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tempmail/generator/email/create?domain=acqq.dev" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "email": "contoh@mail.example",
+    "token": "contoh-token-123"
+  }
+}
+Deskripsi: Create a new temporary email address. Choose a domain from enum or let it choose randomly.
