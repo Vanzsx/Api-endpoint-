@@ -1,0 +1,21 @@
+Nama API: FeelBetter AI
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/feelbetter
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- text (string, wajib, body): The user message or problem to talk about.
+- prompt (string, opsional, body): Optional custom system prompt or persona.
+- chatId (string, opsional, body): Session chat ID for conversation continuity.
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/ai/feelbetter" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"text": "Halo", "prompt": "Halo", "chatId": "contoh-session"}'
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Conversational artificial intelligence that listens and supports users with emotional guidance. Strictly accepts HTTP POST requests with JSON payloads.

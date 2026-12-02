@@ -1,0 +1,20 @@
+Nama API: Transaction Status
+Kategori: USER
+Endpoint URL: https://api.theresav.eu/api/user/status
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- ref_no (string, wajib, query): Transaction Reference ID
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/user/status?ref_no=contoh-ref" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "ref_no": "contoh-ref",
+    "status": "success",
+    "amount": 25000
+  }
+}
+Deskripsi: Check status of a transaction reference for bot and client integrations.

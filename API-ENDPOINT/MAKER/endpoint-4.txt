@@ -1,0 +1,17 @@
+Nama API: Maker Bratvid V2
+Kategori: MAKER
+Endpoint URL: https://api.theresav.eu/api/maker/bratvid/v2
+Method: GET
+Parameter:
+- text (string, wajib, query): -
+- theme (string, opsional, query): -
+- blur (string, opsional, query): -
+- format (string, opsional, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/maker/bratvid/v2?text=Halo&theme=white&blur=0&format=mp4"
+Contoh Response:
+{
+  "status": true,
+  "result": "https://cdn.theresav.eu/example/maker-result.png"
+}
+Deskripsi: Generate 60 FPS animated Brat word-by-word video in MP4 or GIF format with Apple emoji and themes.

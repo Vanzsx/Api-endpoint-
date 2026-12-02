@@ -1,0 +1,21 @@
+Nama API: Spotify Downloader
+Kategori: DOWNLOADER
+Endpoint URL: https://api.theresav.eu/api/download/spotify
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- url (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/download/spotify?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Lagu",
+    "artist": "Artis Contoh",
+    "duration": "03:45",
+    "url": "https://cdn.theresav.eu/example/lagu.mp3"
+  }
+}
+Deskripsi: Download Spotify track directly as MP3 320kbps with full lyrics.

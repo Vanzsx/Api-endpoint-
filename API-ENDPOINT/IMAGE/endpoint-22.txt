@@ -1,0 +1,21 @@
+Nama API: Unblur Image AI
+Kategori: IMAGE
+Endpoint URL: https://api.theresav.eu/api/image/unblur
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- image (file, wajib, body): Blurry image file to unblur and clarify
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/image/unblur" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/image-result.png",
+    "width": 1024,
+    "height": 1024
+  }
+}
+Deskripsi: Clarify, unblur, and sharpen blurry photos seamlessly with AI.

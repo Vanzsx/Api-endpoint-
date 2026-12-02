@@ -1,15 +1,26 @@
-Nama API: Cek User
+Nama API: User Buy Plan
 Kategori: USER
-Endpoint URL: /api/user/check
-Method: GET
-Parameter: id (string, wajib) - id user
-Contoh Request: /api/user/check?id=usr_123
-Contoh Response: {
+Endpoint URL: https://api.theresav.eu/api/user/buy/plan
+Method: POST
+Parameter:
+- apikey (string, wajib, header): -
+- plan (string, wajib, body): Plan type ('premium' or 'vip')
+- days (string, opsional, body): Duration in days (e.g. 30)
+- method (string, opsional, body): Payment method ('balance', 'qris', 'crypto', 'shopeepay', 'gopay_deeplink')
+- promo_code (string, opsional, body): Optional discount promo code
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/user/buy/plan" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"plan": "premium", "days": "contoh", "method": "balance", "promo_code": "contoh"}'
+Contoh Response:
+{
   "status": true,
   "result": {
-    "id": "usr_123",
-    "username": "vanzx",
-    "registered_at": "2026-01-10"
+    "plan": "Premium",
+    "price": 25000,
+    "status": "success",
+    "expires_at": "02 Januari 2027"
   }
 }
-Deskripsi: Ambil data dasar user berdasarkan ID.
+Deskripsi: Purchase or extend membership plan for bot and client integrations.

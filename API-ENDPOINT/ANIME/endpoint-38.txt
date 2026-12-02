@@ -1,0 +1,37 @@
+Nama API: Kuramanime — Batch
+Kategori: ANIME
+Endpoint URL: https://api.theresav.eu/api/anime/kuramanime/batch
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- url (string, wajib, query): Kuramanime batch page URL
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/anime/kuramanime/batch?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "episode": "Episode 1",
+    "streams": [
+      {
+        "quality": "720p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-720p.mp4"
+      },
+      {
+        "quality": "1080p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-1080p.mp4"
+      }
+    ],
+    "downloads": [
+      {
+        "quality": "720p",
+        "url": "https://cdn.theresav.eu/example/download-720p.mp4"
+      }
+    ]
+  }
+}
+Deskripsi: Retrieve batch download links for an anime title on Kuramanime.

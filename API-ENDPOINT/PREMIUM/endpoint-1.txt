@@ -1,14 +1,19 @@
-Nama API: Premium Status
+Nama API: Alight Motion Send
 Kategori: PREMIUM
-Endpoint URL: /api/premium/status
+Endpoint URL: https://api.theresav.eu/api/premium/alightmotion/send
 Method: GET
-Parameter: apikey (string, wajib) - API key user
-Contoh Request: /api/premium/status?apikey=abc123
-Contoh Response: {
+Parameter:
+- apikey (string, wajib, header): -
+- email (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/premium/alightmotion/send?email=user%40example.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
   "result": {
-    "premium": true,
-    "expired": "2026-12-31"
+    "sent": true,
+    "message": "Kode verifikasi dikirim."
   }
 }
-Deskripsi: Cek status premium user berdasarkan API key.
+Deskripsi: Send Alight Motion Premium verification link (Premium: 60/day, VIP: 150/day)

@@ -1,0 +1,34 @@
+Nama API: Animeku Search
+Kategori: ANIME
+Endpoint URL: https://api.theresav.eu/api/anime/animeku/search
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- q (string, wajib, query): Search query for anime title
+- sort (string, opsional, query): Sorting criteria (default: rating)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/anime/animeku/search?q=contoh&sort=rating" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "title": "Contoh Judul 1",
+      "slug": "contoh-judul-1",
+      "thumbnail": "https://cdn.theresav.eu/example/thumb-1.jpg",
+      "url": "https://theresav.eu/example/contoh-judul-1"
+    },
+    {
+      "title": "Contoh Judul 2",
+      "slug": "contoh-judul-2",
+      "thumbnail": "https://cdn.theresav.eu/example/thumb-2.jpg",
+      "url": "https://theresav.eu/example/contoh-judul-2"
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "total": 2
+  }
+}
+Deskripsi: Search anime titles from the Animeku catalogue.

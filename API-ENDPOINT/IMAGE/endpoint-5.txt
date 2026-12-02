@@ -1,0 +1,23 @@
+Nama API: ImagenAI 23 Style
+Kategori: IMAGE
+Endpoint URL: https://api.theresav.eu/api/image/imagenai
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- prompt (string, wajib, query): Text prompt describing the desired image
+- style (string, opsional, query): Artistic style to apply (default: NO_STYLE)
+- width (number, opsional, query): Image width in pixels (default: 512)
+- height (number, opsional, query): Image height in pixels (default: 512)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/image/imagenai?prompt=cyberpunk+sports+car+in+tokyo+rain&style=NO_STYLE&width=512&height=512" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/image-result.png",
+    "width": 1024,
+    "height": 1024
+  }
+}
+Deskripsi: High quality text-to-image generator powered by VidFlow ImagenAI with 23 artistic styles.

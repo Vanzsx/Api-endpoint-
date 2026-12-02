@@ -1,15 +1,27 @@
-Nama API: Remove Background
+Nama API: BigJPG AI Image Upscaler
 Kategori: IMAGE
-Endpoint URL: /api/image/removebg
+Endpoint URL: https://api.theresav.eu/api/image/bigjpg
 Method: POST
-Parameter: image (file/url, wajib) - gambar yang mau diproses
-Contoh Request: {
-  "image": "https://cdn.example.com/input/foto.jpg"
-}
-Contoh Response: {
+Parameter:
+- apikey (string, wajib, header): Your API key
+- image (file, wajib, body): Image file to upscale
+- x2 (string, opsional, body): Scale factor (default: 2)
+- style (string, opsional, body): Image style: 'photo' (regular photo) or 'art' (anime/vector/2D art)
+- noise (string, opsional, body): Noise reduction level: 'none', 'low', 'medium', 'high' (default), 'highest'
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/image/bigjpg" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file" \
+  -F "x2=2" \
+  -F "style=photo" \
+  -F "noise=none"
+Contoh Response:
+{
   "status": true,
   "result": {
-    "url": "https://cdn.example.com/output/foto-nobg.png"
+    "url": "https://cdn.theresav.eu/example/image-result.png",
+    "width": 1024,
+    "height": 1024
   }
 }
-Deskripsi: Hapus background dari gambar.
+Deskripsi: Upscale and denoise anime or photo images up to 4x using BigJPG AI.

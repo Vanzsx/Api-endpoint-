@@ -1,0 +1,23 @@
+Nama API: Wisata Ruhani Info
+Kategori: INFO
+Endpoint URL: https://api.theresav.eu/api/info/wisata/ruhani
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- q (string, opsional, query): Search keyword for destinations or articles
+- category (string, opsional, query): Category enum filter
+- page (integer, opsional, query): Page number (default: 1)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/info/wisata/ruhani?q=contoh&category=blog&page=1" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "title": "Contoh Destinasi Wisata",
+      "url": "https://example.com/wisata-1"
+    }
+  ]
+}
+Deskripsi: Scrape wisata and travel destinations, honeymoon spots, and spiritual tourism articles from WisataRuhani.

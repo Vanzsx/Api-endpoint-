@@ -1,0 +1,21 @@
+Nama API: Magic Hour AI Background Remover
+Kategori: IMAGE
+Endpoint URL: https://api.theresav.eu/api/image/magichour/removebg
+Method: POST
+Parameter:
+- apikey (string, wajib, header): -
+- image (file, opsional, body): Image file (multipart/form-data) to remove background from
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/image/magichour/removebg" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/image-result.png",
+    "width": 1024,
+    "height": 1024
+  }
+}
+Deskripsi: Remove image background into transparent PNG using Magic Hour AI.

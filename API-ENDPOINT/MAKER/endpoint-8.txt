@@ -1,0 +1,15 @@
+Nama API: Maker Fake Free Fire Lobby
+Kategori: MAKER
+Endpoint URL: https://api.theresav.eu/api/maker/fake/ff
+Method: GET
+Parameter:
+- username (string, opsional, query): Free Fire account name (default: Player)
+- lobby (string, opsional, query): Lobby number selection from 1 to 30 (default: random)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/maker/fake/ff?username=username&lobby=1"
+Contoh Response:
+{
+  "status": true,
+  "result": "https://cdn.theresav.eu/example/maker-result.png"
+}
+Deskripsi: Generate fake Free Fire lobby screenshot with custom username and lobby background.

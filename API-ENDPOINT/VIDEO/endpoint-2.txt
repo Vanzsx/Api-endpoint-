@@ -1,0 +1,26 @@
+Nama API: Wan-Fast AI Image to Video
+Kategori: VIDEO
+Endpoint URL: https://api.theresav.eu/api/video/wan/fast
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- image (string, wajib, body): Image file upload, URL, or Base64 string
+- prompt (string, wajib, body): Text prompt describing animation / video movement
+- aspectRatio (string, opsional, body): Aspect ratio: 16:9, 9:16, or 1:1 (default 16:9)
+- wait (boolean, opsional, body): Wait until video rendering completes and return videoUrl directly (boolean)
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/video/wan/fast" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file" \
+  -F "prompt=Halo" \
+  -F "aspectRatio=16:9" \
+  -F "wait=False"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/video-result.mp4",
+    "duration": "00:05"
+  }
+}
+Deskripsi: Generate AI video from an input image and prompt using Wan-2.2-5B-Fast model via proxy pool bypass. Returns task_id for checking status at /info/wan.

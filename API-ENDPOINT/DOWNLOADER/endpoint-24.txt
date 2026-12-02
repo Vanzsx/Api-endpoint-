@@ -1,0 +1,23 @@
+Nama API: SoundCloud Downloader
+Kategori: DOWNLOADER
+Endpoint URL: https://api.theresav.eu/api/download/soundcloud
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- url (string, wajib, query): -
+- quality (string, opsional, query): -
+- format (string, opsional, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/download/soundcloud?url=https%3A%2F%2Fexample.com&quality=contoh&format=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Lagu",
+    "artist": "Artis Contoh",
+    "duration": "03:45",
+    "url": "https://cdn.theresav.eu/example/lagu.mp3"
+  }
+}
+Deskripsi: Download high-quality MP3 audio, cover artwork, and track details from SoundCloud tracks and playlists.

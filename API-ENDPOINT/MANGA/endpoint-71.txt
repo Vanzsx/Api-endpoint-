@@ -1,0 +1,23 @@
+Nama API: MangaToon — Episode / Read
+Kategori: MANGA
+Endpoint URL: https://api.theresav.eu/api/manga/mangatoon/episode
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- url (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/manga/mangatoon/episode?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "chapter": "Chapter 1",
+    "pages": [
+      "https://cdn.theresav.eu/example/page-1.jpg",
+      "https://cdn.theresav.eu/example/page-2.jpg"
+    ]
+  }
+}
+Deskripsi: Fetch all episode page images from MangaToon.

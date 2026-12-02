@@ -1,0 +1,19 @@
+Nama API: Bypass LinkPays
+Kategori: BYPASS
+Endpoint URL: https://api.theresav.eu/api/bypass/linkpays
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- url (string, wajib, query): LinkPays short URL to bypass
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/bypass/linkpays?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://example.com/target",
+    "bypassed": "https://example.com/file.zip"
+  }
+}
+Deskripsi: Bypass LinkPays URL shortener links automatically (traverses WP Safelink blog chain)

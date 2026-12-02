@@ -1,0 +1,21 @@
+Nama API: Active Promo Codes
+Kategori: USER
+Endpoint URL: https://api.theresav.eu/api/user/promos
+Method: GET
+Parameter:
+- apikey (string, opsional, header): Optional API Key for authentication
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/user/promos" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "code": "CONTOH10",
+      "discount": "10%",
+      "quota": 50
+    }
+  ]
+}
+Deskripsi: Retrieve currently active discount promo codes and their remaining quota.

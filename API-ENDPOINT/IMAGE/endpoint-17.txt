@@ -1,0 +1,21 @@
+Nama API: To Femboy
+Kategori: IMAGE
+Endpoint URL: https://api.theresav.eu/api/image/tofemboy
+Method: POST
+Parameter:
+- image (file, opsional, body): -
+- prompt (string, opsional, body): -
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/image/tofemboy" \
+  -F "image=@/path/to/file" \
+  -F "prompt=Halo"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/image-result.png",
+    "width": 1024,
+    "height": 1024
+  }
+}
+Deskripsi: Transform photos into feminine maid femboys whilst preserving facial identity.

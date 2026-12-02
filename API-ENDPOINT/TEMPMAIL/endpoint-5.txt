@@ -1,0 +1,23 @@
+Nama API: EmailQu Check Inbox
+Kategori: TEMPMAIL
+Endpoint URL: https://api.theresav.eu/api/tempmail/emailqu/inbox
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- email (string, wajib, query): Email address to check for received messages
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tempmail/emailqu/inbox?email=user%40example.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "id": "msg-1",
+      "from": "pengirim@example.com",
+      "subject": "Contoh Subjek Email",
+      "received_at": "02 Desember 2026 10:00"
+    }
+  ]
+}
+Deskripsi: Check and retrieve received messages for an EmailQu email address.

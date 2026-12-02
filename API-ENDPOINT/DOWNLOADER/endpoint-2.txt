@@ -1,16 +1,21 @@
-Nama API: Instagram Downloader
+Nama API: Apple Music Downloader
 Kategori: DOWNLOADER
-Endpoint URL: /api/downloader/instagram
+Endpoint URL: https://api.theresav.eu/api/download/applemusic
 Method: GET
-Parameter: url (string, wajib) - link post/reel Instagram
-Contoh Request: /api/downloader/instagram?url=https://www.instagram.com/reel/abc123/
-Contoh Response: {
+Parameter:
+- apikey (string, wajib, header): -
+- url (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/download/applemusic?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
   "result": {
-    "type": "reel",
-    "media": [
-      "https://cdn.example.com/dl/ig.mp4"
-    ]
+    "title": "Contoh Lagu",
+    "artist": "Artis Contoh",
+    "duration": "03:45",
+    "url": "https://cdn.theresav.eu/example/lagu.mp3"
   }
 }
-Deskripsi: Ambil media dari post atau reel Instagram.
+Deskripsi: Download MP3 audio tracks from Apple Music via Aplmate.

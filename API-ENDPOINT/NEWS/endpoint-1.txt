@@ -1,18 +1,29 @@
-Nama API: Berita Terkini
+Nama API: Antara News
 Kategori: NEWS
-Endpoint URL: /api/news/latest
+Endpoint URL: https://api.theresav.eu/api/news/antara
 Method: GET
-Parameter: category (string, opsional) - kategori berita
-limit (number, opsional) - jumlah data
-Contoh Request: /api/news/latest?category=teknologi&limit=5
-Contoh Response: {
+Parameter:
+- apikey (string, wajib, header): API Key
+- source (string, opsional, query): Source news portal
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/news/antara?source=antara" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
   "result": [
     {
-      "title": "Update AI terbaru",
-      "source": "Contoh News",
-      "url": "https://news.example.com/ai-update"
+      "title": "Contoh Berita 1",
+      "link": "https://example.com/berita-1",
+      "published": "02 Desember 2026 10:00",
+      "thumbnail": "https://cdn.theresav.eu/example/news-1.jpg"
+    },
+    {
+      "title": "Contoh Berita 2",
+      "link": "https://example.com/berita-2",
+      "published": "02 Desember 2026 09:30",
+      "thumbnail": "https://cdn.theresav.eu/example/news-2.jpg"
     }
   ]
 }
-Deskripsi: Ambil daftar berita terbaru.
+Deskripsi: Get latest news and article details from Antara News.

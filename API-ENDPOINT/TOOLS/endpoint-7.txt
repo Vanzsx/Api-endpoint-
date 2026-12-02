@@ -1,0 +1,20 @@
+Nama API: MEGA Uploader
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/mega
+Method: POST
+Parameter:
+- apikey (string, wajib, header): -
+- file (file, opsional, body): -
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/tools/mega" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "file=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/file.zip",
+    "id": "a1b2"
+  }
+}
+Deskripsi: Upload files to MEGA cloud storage with auto-generated account and get direct share links.

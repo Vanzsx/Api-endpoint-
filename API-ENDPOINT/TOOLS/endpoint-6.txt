@@ -1,0 +1,20 @@
+Nama API: HTML Live Preview
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/htmlpreview
+Method: POST
+Parameter:
+- apikey (string, wajib, header): -
+- html (string, wajib, body): HTML/CSS/JS code to preview
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/tools/htmlpreview" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"html": "contoh"}'
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/preview.html"
+  }
+}
+Deskripsi: Convert HTML/CSS/JS code into a live shareable web page with interactive rendering.

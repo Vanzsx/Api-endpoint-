@@ -1,0 +1,24 @@
+Nama API: Cecan Jepang
+Kategori: CECAN
+Endpoint URL: https://api.theresav.eu/api/cecan/jepang
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/cecan/jepang" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "title": "Contoh Gambar 1",
+      "url": "https://cdn.theresav.eu/example/gambar-1.jpg"
+    },
+    {
+      "title": "Contoh Gambar 2",
+      "url": "https://cdn.theresav.eu/example/gambar-2.jpg"
+    }
+  ]
+}
+Deskripsi: Get random Cecan Jepang image directly as image buffer.

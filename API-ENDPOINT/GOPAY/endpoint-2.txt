@@ -1,0 +1,26 @@
+Nama API: GoPay & QRIS Charge Generator
+Kategori: GOPAY
+Endpoint URL: https://api.theresav.eu/api/gopay/create
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- amount (number, wajib, body): Nominal amount in IDR (min Rp 1)
+- type (string, opsional, body): Charge type enum: qris, deeplink
+- server_key (string, opsional, body): Midtrans Server Key (optional if connected via /gopay/otp)
+- ref_no (string, opsional, body): Custom transaction reference ID
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/gopay/create" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"amount": 10000, "type": "qris", "server_key": "contoh", "ref_no": "contoh-ref"}'
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "ref_no": "contoh-ref",
+    "amount": 10000,
+    "qris": "00020101021226670016COM.GOOGLE.PAY...",
+    "expires_at": "02 Desember 2026 10:15 WIB"
+  }
+}
+Deskripsi: Generate dynamic single-use QRIS or GoPay deeplink with user-supplied Midtrans Server Key, custom nominal, and custom reference ID.

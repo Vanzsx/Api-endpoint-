@@ -1,0 +1,23 @@
+Nama API: GetStickerPack Download
+Kategori: DOWNLOADER
+Endpoint URL: https://api.theresav.eu/api/download/getsticker
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- url (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/download/getsticker?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Sticker Pack",
+    "total": 2,
+    "stickers": [
+      "https://cdn.theresav.eu/example/sticker-1.webp",
+      "https://cdn.theresav.eu/example/sticker-2.webp"
+    ]
+  }
+}
+Deskripsi: Retrieve sticker image links from getstickerpack.com packs.

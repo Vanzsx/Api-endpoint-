@@ -1,0 +1,20 @@
+Nama API: AI Felo
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/felo
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication.
+- text (string, wajib, query): Search query to submit to Felo AI.
+- chatId (string, opsional, query): Session chat ID for conversation continuity.
+- turnstile_token (string, opsional, query): Cloudflare Turnstile session token if bypassing web verification.
+- felo_key (string, opsional, query): Official Felo OpenAPI key for direct server-to-server queries.
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/felo?text=Halo&chatId=contoh-session&turnstile_token=contoh&felo_key=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Felo AI conversational search engine with session memory and OpenAPI support.

@@ -1,0 +1,29 @@
+Nama API: Stockbit Market
+Kategori: MARKET
+Endpoint URL: https://api.theresav.eu/api/market/stockbit
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- ticker (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/market/stockbit?ticker=AADI" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "price": 95000,
+      "change": 2.5
+    },
+    {
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "price": 3500,
+      "change": 1.2
+    }
+  ]
+}
+Deskripsi: Indonesian stock market overview, fundamental valuation, company profile, and community stream discussions from Stockbit.

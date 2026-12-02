@@ -1,0 +1,22 @@
+Nama API: User Topup
+Kategori: USER
+Endpoint URL: https://api.theresav.eu/api/user/topup
+Method: POST
+Parameter:
+- apikey (string, wajib, header): -
+- amount (string, wajib, body): Top-up amount in IDR (min Rp 100)
+- method (string, opsional, body): Payment method ('qris', 'gopay', or 'crypto')
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/user/topup" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"amount": 10000, "method": "qris"}'
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "amount": 25000,
+    "qris": "00020101021226670016COM.GOOGLE.PAY..."
+  }
+}
+Deskripsi: Create a balance top-up payment for bot and client integrations.

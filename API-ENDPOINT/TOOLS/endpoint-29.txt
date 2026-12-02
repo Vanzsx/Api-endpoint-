@@ -1,0 +1,21 @@
+Nama API: YouTube Video AI Summarizer
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/youtube/summary
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- url (string, wajib, query): YouTube video URL (e.g. https://www.youtube.com/watch?v=...)
+- language (string, opsional, query): Language enum: id, en, ms, ja, ko, zh, es, fr, de, ar, ru, pt, hi
+- key_moments (boolean, opsional, query): Include key moments timeline (true or false)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tools/youtube/summary?url=https%3A%2F%2Fexample.com&language=id&key_moments=True" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul Video",
+    "summary": "Ini contoh ringkasan video dalam beberapa kalimat."
+  }
+}
+Deskripsi: Generate comprehensive AI summary, key takeaways, and timeline analysis for any YouTube video URL.

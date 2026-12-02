@@ -1,0 +1,20 @@
+Nama API: Vocal Remover
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/vocalremove
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- audio (file, opsional, body): Uploaded audio file
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/tools/vocalremove" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "audio=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "vocal": "https://cdn.theresav.eu/example/vocal.mp3",
+    "instrumental": "https://cdn.theresav.eu/example/instrumental.mp3"
+  }
+}
+Deskripsi: Removes vocals from an audio file and returns vocal & instrumental audio tracks.

@@ -1,0 +1,30 @@
+Nama API: E-Hentai Search & Gallery Viewer
+Kategori: NSFW
+Endpoint URL: https://api.theresav.eu/api/nsfw/ehentai
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- type (string, opsional, query): Operation type: search or detail (default: search)
+- query (string, opsional, query): Search keyword or tag (e.g. parody:naruto, language:english)
+- url (string, opsional, query): E-Hentai gallery URL (e.g. https://e-hentai.org/g/4296506/4ad104aa29/)
+- gid (number, opsional, query): Gallery numerical ID
+- token (string, opsional, query): Gallery security token
+- max_images (number, opsional, query): Number of full-resolution images to resolve in detail mode (default: 5, max: 20)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/nsfw/ehentai?type=search&query=contoh&url=https%3A%2F%2Fexample.com&gid=1&token=contoh&max_images=5" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "title": "Contoh Gambar 1",
+      "url": "https://cdn.theresav.eu/example/gambar-1.jpg"
+    },
+    {
+      "title": "Contoh Gambar 2",
+      "url": "https://cdn.theresav.eu/example/gambar-2.jpg"
+    }
+  ]
+}
+Deskripsi: Search E-Hentai galleries with rich metadata tags, or retrieve full gallery details and resolved page images.

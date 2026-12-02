@@ -1,0 +1,23 @@
+Nama API: Image Upscaler
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/hd
+Method: POST
+Parameter:
+- apikey (string, wajib, header): -
+- image (file, opsional, body): -
+- scale (string, opsional, body): -
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/tools/hd" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file" \
+  -F "scale=2"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/upscaled.png",
+    "width": 2048,
+    "height": 2048
+  }
+}
+Deskripsi: Upscale images 2x or 4x with file upload using iLoveIMG AI.

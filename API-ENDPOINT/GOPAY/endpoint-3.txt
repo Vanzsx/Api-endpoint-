@@ -1,0 +1,21 @@
+Nama API: GoBiz Login & Request OTP
+Kategori: GOPAY
+Endpoint URL: https://api.theresav.eu/api/gopay/login
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- phone (string, wajib, body): Registered phone number (e.g. 08123456789)
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/gopay/login" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"phone": "08123456789"}'
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "otp_sent": true,
+    "session": "contoh-session"
+  }
+}
+Deskripsi: Request GoBiz authentication OTP for GoPay Merchant account by phone number.

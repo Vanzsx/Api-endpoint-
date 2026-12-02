@@ -1,17 +1,33 @@
-Nama API: Vidio Search
+Nama API: Vidio Detail
 Kategori: VIDIO
-Endpoint URL: /api/vidio/search
+Endpoint URL: https://api.theresav.eu/api/vidio/detail
 Method: GET
-Parameter: q (string, wajib) - kata kunci video
-Contoh Request: /api/vidio/search?q=highlight+bola
-Contoh Response: {
+Parameter:
+- apikey (string, wajib, header): -
+- url (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/vidio/detail?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
-  "result": [
-    {
-      "title": "Highlight Bola Malam Ini",
-      "url": "https://www.vidio.com/watch/123",
-      "duration": "10:21"
-    }
-  ]
+  "result": {
+    "title": "Contoh Judul",
+    "synopsis": "Sinopsis contoh untuk ilustrasi dokumentasi.",
+    "thumbnail": "https://cdn.theresav.eu/example/thumb.jpg",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "status": "Ongoing",
+    "rating": 8.5,
+    "episodes": [
+      {
+        "episode": 1,
+        "title": "Episode 1",
+        "url": "https://theresav.eu/example/episode-1"
+      }
+    ]
+  }
 }
-Deskripsi: Cari video dari Vidio berdasarkan kata kunci.
+Deskripsi: Get comprehensive metadata and information of a video from Vidio.com.

@@ -1,0 +1,19 @@
+Nama API: Maker Instagram Quote Chat
+Kategori: MAKER
+Endpoint URL: https://api.theresav.eu/api/maker/ig/qc
+Method: POST
+Parameter:
+- text (string, opsional, body): Chat bubble message text (required if no image provided)
+- image (file, opsional, body): Upload message image (multipart/form-data) or image URL
+- time (string, opsional, body): Message menu time (e.g. 'SAT 15.28', default: current time)
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/maker/ig/qc" \
+  -F "text=Halo" \
+  -F "image=@/path/to/file" \
+  -F "time=contoh"
+Contoh Response:
+{
+  "status": true,
+  "result": "https://cdn.theresav.eu/example/maker-result.png"
+}
+Deskripsi: Generate Instagram aesthetic direct message quote chat screenshot with emoji reactions and media.

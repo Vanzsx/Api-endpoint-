@@ -1,0 +1,19 @@
+Nama API: Optical Character Recognition (OCR)
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/ocr
+Method: POST
+Parameter:
+- apikey (string, wajib, header): -
+- image (file, opsional, body): -
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/tools/ocr" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "text": "Contoh teks hasil OCR dari gambar."
+  }
+}
+Deskripsi: Extract text and numbers from uploaded images using a Deep-Learning OCR Engine (POST multipart/form-data).

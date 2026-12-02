@@ -1,0 +1,18 @@
+Nama API: TempMail Org Create Mailbox
+Kategori: TEMPMAIL
+Endpoint URL: https://api.theresav.eu/api/tempmail/tempmail/org/create
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tempmail/tempmail/org/create" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "email": "contoh@mail.example",
+    "token": "contoh-token-123"
+  }
+}
+Deskripsi: Create a disposable Temp-Mail mailbox and receive an access token.

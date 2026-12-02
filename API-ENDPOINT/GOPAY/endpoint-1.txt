@@ -1,16 +1,22 @@
-Nama API: GoPay Cek Nama
+Nama API: GoPay & QRIS Order Canceller
 Kategori: GOPAY
-Endpoint URL: /api/gopay/cek-nama
+Endpoint URL: https://api.theresav.eu/api/gopay/cancel
 Method: POST
-Parameter: phone (string, wajib) - nomor HP tujuan
-Contoh Request: {
-  "phone": "081234567890"
-}
-Contoh Response: {
+Parameter:
+- apikey (string, wajib, header): Your API key
+- ref_no (string, wajib, body): Transaction reference ID
+- server_key (string, opsional, body): Midtrans Server Key (optional if connected via /gopay/otp)
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/gopay/cancel" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"ref_no": "contoh-ref", "server_key": "contoh"}'
+Contoh Response:
+{
   "status": true,
   "result": {
-    "phone": "081234567890",
-    "name": "BUDI S"
+    "ref_no": "contoh-ref",
+    "status": "cancelled"
   }
 }
-Deskripsi: Cek nama akun GoPay dari nomor HP.
+Deskripsi: Cancel an active single-use QRIS or GoPay charge directly at the acquirer using user Midtrans Server Key.

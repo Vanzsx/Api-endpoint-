@@ -1,0 +1,19 @@
+Nama API: Universal Bypass
+Kategori: BYPASS
+Endpoint URL: https://api.theresav.eu/api/bypass/universal
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- url (string, wajib, query): Target URL to bypass
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/bypass/universal?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://example.com/target",
+    "bypassed": "https://example.com/file.zip"
+  }
+}
+Deskripsi: Bypasses various link shorteners and executors (sfl.gl, sub2unlock, subs4unlock, linkvertise, etc.).

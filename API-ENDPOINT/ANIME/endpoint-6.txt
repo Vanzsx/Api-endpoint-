@@ -1,0 +1,39 @@
+Nama API: AniBatch — Stream
+Kategori: ANIME
+Endpoint URL: https://api.theresav.eu/api/anime/anibatch/stream
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- slug (string, wajib, query): Anime slug identifier or play URL
+- episode (string, opsional, query): Episode number (e.g. 1)
+- resolve (string, opsional, query): Resolve stream links and media probes (default: false)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/anime/anibatch/stream?slug=contoh&episode=1&resolve=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "episode": "Episode 1",
+    "streams": [
+      {
+        "quality": "720p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-720p.mp4"
+      },
+      {
+        "quality": "1080p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-1080p.mp4"
+      }
+    ],
+    "downloads": [
+      {
+        "quality": "720p",
+        "url": "https://cdn.theresav.eu/example/download-720p.mp4"
+      }
+    ]
+  }
+}
+Deskripsi: Retrieve video streaming servers and playable embeds for an episode on AniBatch.

@@ -1,0 +1,18 @@
+Nama API: DeepAI Multi-Model
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/deepai
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- text (string, wajib, query): Message or question for the AI
+- model (string, opsional, query): AI model choice (default: standard)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/deepai?text=Halo&model=standard" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Chat with state-of-the-art models (DeepSeek, Gemini, Llama, GPT) via DeepAI.

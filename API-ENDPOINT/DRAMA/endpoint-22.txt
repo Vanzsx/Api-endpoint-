@@ -1,0 +1,38 @@
+Nama API: Viu Stream & Playback
+Kategori: DRAMA
+Endpoint URL: https://api.theresav.eu/api/drama/viu/stream
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- id (string, wajib, query): Product ID, title, or video URL
+- quality (string, opsional, query): Quality enum: 240p, 480p, 720p, 1080p
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/drama/viu/stream?id=contoh&quality=240p" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "episode": "Episode 1",
+    "streams": [
+      {
+        "quality": "720p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-720p.mp4"
+      },
+      {
+        "quality": "1080p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-1080p.mp4"
+      }
+    ],
+    "downloads": [
+      {
+        "quality": "720p",
+        "url": "https://cdn.theresav.eu/example/download-720p.mp4"
+      }
+    ]
+  }
+}
+Deskripsi: Unlock and resolve streaming m3u8 playlist (240p, 480p, 720p, 1080p) and subtitles for a Viu episode.

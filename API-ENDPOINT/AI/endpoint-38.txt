@@ -1,0 +1,20 @@
+Nama API: AI QwertyBot
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/qwertybot
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- text (string, wajib, query): Message or query for QwertyBot AI
+- model (string, opsional, query): Model choice: 'flash' (default), 'turbo', or 'pro'
+- sessionId (string, opsional, query): Session ID for ongoing conversation (optional)
+- image (string, opsional, query): Image URL for multimodal analysis (optional)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/qwertybot?text=Halo&model=flash&sessionId=contoh-session&image=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Multimodal AI assistant (QwertyBot 4.0 / Gemini) with multi-turn conversation and model selection (flash, turbo, pro).

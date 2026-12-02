@@ -1,0 +1,32 @@
+Nama API: Google Drive Downloader
+Kategori: DOWNLOADER
+Endpoint URL: https://api.theresav.eu/api/download/gdrive
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- url (string, wajib, query): Google Drive share link or File ID
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/download/gdrive?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1OajK0hWcAlqAIsTTXdF4NYXa9KDtsGr6%2Fview%3Fusp%3Dsharing" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Video",
+    "thumbnail": "https://cdn.theresav.eu/example/thumb.jpg",
+    "duration": "00:30",
+    "downloads": [
+      {
+        "quality": "720p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/video-720p.mp4"
+      },
+      {
+        "quality": "1080p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/video-1080p.mp4"
+      }
+    ]
+  }
+}
+Deskripsi: Fetch complete metadata, direct download link, and file details from Google Drive.

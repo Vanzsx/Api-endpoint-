@@ -1,0 +1,23 @@
+Nama API: DeepFakeMaker Watermark Remover
+Kategori: IMAGE
+Endpoint URL: https://api.theresav.eu/api/image/deepfakemaker
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Your API key
+- image (file, wajib, body): Image file from which to remove watermark
+- extra (string, opsional, body): Type of element to remove: 'watermark' (default), 'text', 'logo', 'stamp', 'subtitle', 'all'
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/image/deepfakemaker" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file" \
+  -F "extra=watermark"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/image-result.png",
+    "width": 1024,
+    "height": 1024
+  }
+}
+Deskripsi: Remove watermarks, logos, text, stamps, or subtitles from images using DeepFakeMaker FLUX Dev inpainting AI.

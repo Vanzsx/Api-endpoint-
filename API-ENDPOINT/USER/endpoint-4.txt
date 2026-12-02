@@ -1,0 +1,21 @@
+Nama API: Refund Transaction
+Kategori: USER
+Endpoint URL: https://api.theresav.eu/api/user/refund
+Method: POST
+Parameter:
+- apikey (string, wajib, header): -
+- ref_no (string, wajib, body): Transaction Reference ID to refund
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/user/refund" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"ref_no": "contoh-ref"}'
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "ref_no": "contoh-ref",
+    "status": "refunded"
+  }
+}
+Deskripsi: Request an automatic refund for a GoPay QRIS top-up or plan purchase within 20 minutes of completion.

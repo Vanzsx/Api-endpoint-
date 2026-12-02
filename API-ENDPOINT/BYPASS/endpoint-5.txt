@@ -1,0 +1,20 @@
+Nama API: Bypass CutWin
+Kategori: BYPASS
+Endpoint URL: https://api.theresav.eu/api/bypass/cutwin
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- url (string, wajib, query): CutWin short URL to bypass
+- wait (string, opsional, query): Optional wait time before request in milliseconds
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/bypass/cutwin?url=https%3A%2F%2Fexample.com&wait=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://example.com/target",
+    "bypassed": "https://example.com/file.zip"
+  }
+}
+Deskripsi: Bypass CutWin shortlinks (cutw.in, cutwin.com, cutwin.net, cutwin.org, cutwin.cz) and extract direct destination URL automatically.

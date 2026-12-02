@@ -1,0 +1,27 @@
+Nama API: Search Douyin
+Kategori: SEARCH
+Endpoint URL: https://api.theresav.eu/api/search/douyin
+Method: GET
+Parameter:
+- (tidak ada parameter)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/search/douyin"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "title": "Contoh Hasil 1",
+      "url": "https://example.com/hasil-1",
+      "thumbnail": "https://cdn.theresav.eu/example/hasil-1.jpg",
+      "description": "Deskripsi contoh hasil pencarian."
+    },
+    {
+      "title": "Contoh Hasil 2",
+      "url": "https://example.com/hasil-2",
+      "thumbnail": "https://cdn.theresav.eu/example/hasil-2.jpg",
+      "description": "Deskripsi contoh hasil pencarian."
+    }
+  ]
+}
+Deskripsi: Publicly search Douyin videos without login via so.douyin.com.

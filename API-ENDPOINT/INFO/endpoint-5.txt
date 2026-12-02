@@ -1,0 +1,20 @@
+Nama API: User Information
+Kategori: INFO
+Endpoint URL: https://api.theresav.eu/api/info/user
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/info/user" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "username": "contohuser",
+    "plan": "Free",
+    "balance": 0,
+    "limit": 100
+  }
+}
+Deskripsi: Check user profile, account status, balance, plan expiry, usage, and API key info.

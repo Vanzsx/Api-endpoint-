@@ -1,0 +1,20 @@
+Nama API: Vplink URL Shortener
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/vplink
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- url (string, wajib, query): Destination URL to shorten
+- alias (string, opsional, query): Custom alias for the shortened URL
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tools/vplink?url=https%3A%2F%2Fgoogle.com&alias=mycustomlink" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "longUrl": "https://example.com/link-panjang",
+    "shortUrl": "https://short.example/abc123"
+  }
+}
+Deskripsi: Shorten URL using Vplink.in

@@ -1,0 +1,19 @@
+Nama API: Mailbin Generate Mailbox
+Kategori: TEMPMAIL
+Endpoint URL: https://api.theresav.eu/api/tempmail/mailbin/generate
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- domain (string, opsional, query): Domain enum: benn.mom, luca.surf, gomall.buzz, gomall.rest, gomall.sbs, mailbin.buzz, gomart.website, nina.surf, gomall.space, gomall.cyou, mailbin.cyou, mailbin.sbs, mailbin.store, mailc.online, mailc.site
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tempmail/mailbin/generate?domain=benn.mom" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "email": "contoh@mail.example",
+    "token": "contoh-token-123"
+  }
+}
+Deskripsi: Generate a new temporary disposable email address using domain enum.

@@ -1,0 +1,18 @@
+Nama API: Netflix Premium Token Generator
+Kategori: PREMIUM
+Endpoint URL: https://api.theresav.eu/api/premium/netflix
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/premium/netflix" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "token": "eyJhbGciOiJIUzI1NiJ9.contoh.token",
+    "cookie": "NetflixId=contoh-cookie"
+  }
+}
+Deskripsi: Generate Netflix token links

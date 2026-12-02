@@ -1,0 +1,15 @@
+Nama API: Maker Quote Card
+Kategori: MAKER
+Endpoint URL: https://api.theresav.eu/api/maker/quote
+Method: GET
+Parameter:
+- text (string, wajib, query): -
+- theme (string, opsional, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/maker/quote?text=Halo&theme=quote"
+Contoh Response:
+{
+  "status": true,
+  "result": "https://cdn.theresav.eu/example/maker-result.png"
+}
+Deskripsi: Generate aesthetic quote card image with bulge distortion, Apple emojis, and styling.

@@ -1,0 +1,18 @@
+Nama API: Google Gemini (Anonymous)
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/gemini
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication.
+- prompt (string, wajib, query): The prompt or question to ask Google Gemini.
+- chatId (string, opsional, query): Session chat ID for conversation continuity.
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/gemini?prompt=Halo&chatId=contoh-session" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Chat with Google Gemini AI for free without login.

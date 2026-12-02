@@ -1,0 +1,24 @@
+Nama API: NSFW Opai Anime
+Kategori: NSFW
+Endpoint URL: https://api.theresav.eu/api/nsfw/opaianime
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/nsfw/opaianime" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "title": "Contoh Gambar 1",
+      "url": "https://cdn.theresav.eu/example/gambar-1.jpg"
+    },
+    {
+      "title": "Contoh Gambar 2",
+      "url": "https://cdn.theresav.eu/example/gambar-2.jpg"
+    }
+  ]
+}
+Deskripsi: Get random NSFW Opai Anime image directly as image buffer.

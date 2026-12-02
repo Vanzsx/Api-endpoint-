@@ -1,15 +1,30 @@
-Nama API: Cek Harga Crypto
+Nama API: Mobee Cryptocurrency Market
 Kategori: MARKET
-Endpoint URL: /api/market/crypto
+Endpoint URL: https://api.theresav.eu/api/market/mobee
 Method: GET
-Parameter: symbol (string, wajib) - simbol coin, contoh BTC
-Contoh Request: /api/market/crypto?symbol=BTC
-Contoh Response: {
+Parameter:
+- apikey (string, wajib, header): -
+- symbol (string, wajib, query): -
+- currency (string, opsional, query): Trading pair quote currency ('IDR' or 'USDT', default: IDR)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/market/mobee?symbol=1MBABYDOGE&currency=IDR" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
-  "result": {
-    "symbol": "BTC",
-    "price_usd": 67500,
-    "change_24h": "-1.2%"
-  }
+  "result": [
+    {
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "price": 95000,
+      "change": 2.5
+    },
+    {
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "price": 3500,
+      "change": 1.2
+    }
+  ]
 }
-Deskripsi: Cek harga crypto terbaru.
+Deskripsi: Real-time cryptocurrency market data from Mobee Indonesia, including token pricing, 24-hour summary metrics, full 5-level order book depth, and recent trade history.

@@ -1,0 +1,23 @@
+Nama API: TikTok Comment Stickers
+Kategori: DOWNLOADER
+Endpoint URL: https://api.theresav.eu/api/download/tiktok/sticker
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- url (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/download/tiktok/sticker?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Sticker Pack",
+    "total": 2,
+    "stickers": [
+      "https://cdn.theresav.eu/example/sticker-1.webp",
+      "https://cdn.theresav.eu/example/sticker-2.webp"
+    ]
+  }
+}
+Deskripsi: Scrape and retrieve all comment stickers and photos from a TikTok video.

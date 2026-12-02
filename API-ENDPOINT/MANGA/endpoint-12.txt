@@ -1,0 +1,33 @@
+Nama API: HentaiXYuri — Detail
+Kategori: MANGA
+Endpoint URL: https://api.theresav.eu/api/manga/hentaixyuri/detail
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- slug (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/manga/hentaixyuri/detail?slug=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "synopsis": "Sinopsis contoh untuk ilustrasi dokumentasi.",
+    "thumbnail": "https://cdn.theresav.eu/example/thumb.jpg",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "status": "Ongoing",
+    "rating": 8.5,
+    "episodes": [
+      {
+        "episode": 1,
+        "title": "Episode 1",
+        "url": "https://theresav.eu/example/episode-1"
+      }
+    ]
+  }
+}
+Deskripsi: Get manga details and chapters from HentaiXYuri.

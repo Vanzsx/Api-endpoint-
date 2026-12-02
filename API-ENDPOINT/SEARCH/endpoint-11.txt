@@ -1,0 +1,29 @@
+Nama API: Lens Resale Valuation
+Kategori: SEARCH
+Endpoint URL: https://api.theresav.eu/api/search/lens/resale
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- query (string, wajib, query): Product name or brand
+- image (string, opsional, query): Product image URL (optional)
+- country (string, opsional, query): Country enum: ID, US, GB, SG, MY, JP, AU, CA, DE, FR
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/search/lens/resale?query=contoh&image=contoh&country=ID" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "description": "Contoh deskripsi objek yang terdeteksi pada gambar.",
+    "objects": [
+      "sepatu",
+      "tas",
+      "baju"
+    ],
+    "matches": [
+      "https://example.com/produk-1",
+      "https://example.com/produk-2"
+    ]
+  }
+}
+Deskripsi: Estimate product resale value, typical secondary market prices, and optimal buying/selling advice.

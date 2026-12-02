@@ -1,0 +1,25 @@
+Nama API: Magic Hour AI Image Upscaler
+Kategori: IMAGE
+Endpoint URL: https://api.theresav.eu/api/image/magichour/upscale
+Method: POST
+Parameter:
+- apikey (string, wajib, header): API Key
+- image (string, wajib, body): Image file (multipart/form-data) to upscale
+- scale_factor (string, opsional, body): Scale factor (default: 2)
+- enhancement (string, opsional, body): AI enhancement mode (default: Balanced)
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/image/magichour/upscale" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "image=@/path/to/file" \
+  -F "scale_factor=2" \
+  -F "enhancement=Balanced"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/image-result.png",
+    "width": 1024,
+    "height": 1024
+  }
+}
+Deskripsi: Upscale and enhance image resolution using Magic Hour AI Image Upscaler by uploading an image file (multipart/form-data).

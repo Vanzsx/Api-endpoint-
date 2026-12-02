@@ -1,0 +1,17 @@
+Nama API: Mistral AI
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/mistral
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication.
+- text (string, wajib, query): Prompt message for Mistral AI.
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/mistral?text=Halo" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Chat with Mistral AI using session credentials or auto-rotation via Emailnator.

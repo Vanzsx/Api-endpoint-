@@ -1,0 +1,33 @@
+Nama API: Sokuja Detail
+Kategori: ANIME
+Endpoint URL: https://api.theresav.eu/api/anime/sokuja/detail
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- url (string, wajib, query): Sokuja anime URL or slug
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/anime/sokuja/detail?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "synopsis": "Sinopsis contoh untuk ilustrasi dokumentasi.",
+    "thumbnail": "https://cdn.theresav.eu/example/thumb.jpg",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "status": "Ongoing",
+    "rating": 8.5,
+    "episodes": [
+      {
+        "episode": 1,
+        "title": "Episode 1",
+        "url": "https://theresav.eu/example/episode-1"
+      }
+    ]
+  }
+}
+Deskripsi: Fetch anime details from Sokuja.

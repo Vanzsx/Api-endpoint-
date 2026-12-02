@@ -1,0 +1,30 @@
+Nama API: Zerochan
+Kategori: SEARCH
+Endpoint URL: https://api.theresav.eu/api/search/zerochan
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Authentication API Key
+- query (string, wajib, query): Search anime character or series tag on Zerochan
+- count (integer, opsional, query): Number of image results to return (1-5, default: 1)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/search/zerochan?query=contoh&count=1" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "title": "Contoh Hasil 1",
+      "url": "https://example.com/hasil-1",
+      "thumbnail": "https://cdn.theresav.eu/example/hasil-1.jpg",
+      "description": "Deskripsi contoh hasil pencarian."
+    },
+    {
+      "title": "Contoh Hasil 2",
+      "url": "https://example.com/hasil-2",
+      "thumbnail": "https://cdn.theresav.eu/example/hasil-2.jpg",
+      "description": "Deskripsi contoh hasil pencarian."
+    }
+  ]
+}
+Deskripsi: Fetches anime and waifu artworks from Zerochan.

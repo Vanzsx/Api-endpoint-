@@ -1,0 +1,31 @@
+Nama API: TradingView Market Movers
+Kategori: MARKET
+Endpoint URL: https://api.theresav.eu/api/market/movers
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- type (string, opsional, query): Market movers category filter (market_cap, gainers, losers, volume. Default: market_cap)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/market/movers?type=market_cap" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "gainers": [
+      {
+        "symbol": "BBCA",
+        "price": 9875,
+        "change": 2.5
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "BBRI",
+        "price": 4500,
+        "change": -1.2
+      }
+    ]
+  }
+}
+Deskripsi: Overview of Indonesian stock market (IDX) movers from TradingView, featuring technical analysis ratings, market capitalisation, and trading volumes.

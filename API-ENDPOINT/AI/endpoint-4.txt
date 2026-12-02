@@ -1,0 +1,17 @@
+Nama API: BypassAI — Humanize Text
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/bypassai
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- text (string, wajib, query): Text to humanize and rewrite
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/bypassai?text=Halo" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Rewrite text to bypass AI detection.

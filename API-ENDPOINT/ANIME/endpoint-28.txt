@@ -1,0 +1,33 @@
+Nama API: Animein — Trailers
+Kategori: ANIME
+Endpoint URL: https://api.theresav.eu/api/anime/animein/trailers
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- id (string, wajib, query): Anime ID for trailer list
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/anime/animein/trailers?id=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "synopsis": "Sinopsis contoh untuk ilustrasi dokumentasi.",
+    "thumbnail": "https://cdn.theresav.eu/example/thumb.jpg",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "status": "Ongoing",
+    "rating": 8.5,
+    "episodes": [
+      {
+        "episode": 1,
+        "title": "Episode 1",
+        "url": "https://theresav.eu/example/episode-1"
+      }
+    ]
+  }
+}
+Deskripsi: Fetch YouTube trailers for an anime from Animein.

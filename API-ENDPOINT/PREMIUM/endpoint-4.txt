@@ -1,0 +1,20 @@
+Nama API: WhatsApp Channel Reaction
+Kategori: PREMIUM
+Endpoint URL: https://api.theresav.eu/api/premium/reactch
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- url (string, wajib, query): WhatsApp channel post URL (e.g. https://whatsapp.com/channel/0029VbDujt4Gk1FzbeEad52n/109)
+- reaction (string, wajib, query): Emoji reaction (e.g. ❤️ or ❤️,🔥)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/premium/reactch?url=https%3A%2F%2Fexample.com&reaction=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "reacted": true,
+    "channel": "contoh-channel"
+  }
+}
+Deskripsi: Automated WhatsApp channel reaction service utilising high-speed VIP infrastructure (Premium & VIP only).

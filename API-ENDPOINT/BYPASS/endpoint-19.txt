@@ -1,0 +1,19 @@
+Nama API: Shrinkme Bypass
+Kategori: BYPASS
+Endpoint URL: https://api.theresav.eu/api/bypass/shrinkme
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- url (string, wajib, query): Shrinkme shortener URL to bypass
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/bypass/shrinkme?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://example.com/target",
+    "bypassed": "https://example.com/file.zip"
+  }
+}
+Deskripsi: Bypass shortlinks from shrinkme.click / shrinkme.io / en.shrinke.me domains.

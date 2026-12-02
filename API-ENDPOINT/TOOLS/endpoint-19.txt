@@ -1,0 +1,22 @@
+Nama API: Shazam Track Details & Lyrics
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/shazam/track
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- id (string, wajib, query): Shazam track key ID
+- country (string, opsional, query): Country enum: ID, US, GB, SG, MY, JP, AU, CA, DE, FR
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tools/shazam/track?id=contoh&country=ID" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul Lagu",
+    "artist": "Artis Contoh",
+    "album": "Contoh Album",
+    "cover": "https://cdn.theresav.eu/example/cover.jpg"
+  }
+}
+Deskripsi: Get comprehensive track metadata, album, release year, and full lyrics by Shazam track key ID.

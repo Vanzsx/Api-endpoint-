@@ -1,0 +1,33 @@
+Nama API: Animeku Detail
+Kategori: ANIME
+Endpoint URL: https://api.theresav.eu/api/anime/animeku/detail
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- id (string, wajib, query): Category ID of the anime
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/anime/animeku/detail?id=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "synopsis": "Sinopsis contoh untuk ilustrasi dokumentasi.",
+    "thumbnail": "https://cdn.theresav.eu/example/thumb.jpg",
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "status": "Ongoing",
+    "rating": 8.5,
+    "episodes": [
+      {
+        "episode": 1,
+        "title": "Episode 1",
+        "url": "https://theresav.eu/example/episode-1"
+      }
+    ]
+  }
+}
+Deskripsi: Retrieve full details of an anime by category ID (cid).

@@ -1,0 +1,40 @@
+Nama API: Animein — Episodes
+Kategori: ANIME
+Endpoint URL: https://api.theresav.eu/api/anime/animein/episodes
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- id (string, wajib, query): Anime ID
+- page (string, opsional, query): Episode page number
+- search (string, opsional, query): Search episode query or number
+- all (string, opsional, query): Fetch all episodes across all pages
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/anime/animein/episodes?id=contoh&page=1&search=contoh&all=true" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "episode": "Episode 1",
+    "streams": [
+      {
+        "quality": "720p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-720p.mp4"
+      },
+      {
+        "quality": "1080p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-1080p.mp4"
+      }
+    ],
+    "downloads": [
+      {
+        "quality": "720p",
+        "url": "https://cdn.theresav.eu/example/download-720p.mp4"
+      }
+    ]
+  }
+}
+Deskripsi: Fetch paginated or full episode list for an anime from Animein.

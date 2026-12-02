@@ -1,0 +1,28 @@
+Nama API: Kemenag Shorts Video
+Kategori: NEWS
+Endpoint URL: https://api.theresav.eu/api/news/kemenag/shorts
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/news/kemenag/shorts" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "title": "Contoh Berita 1",
+      "link": "https://example.com/berita-1",
+      "published": "02 Desember 2026 10:00",
+      "thumbnail": "https://cdn.theresav.eu/example/news-1.jpg"
+    },
+    {
+      "title": "Contoh Berita 2",
+      "link": "https://example.com/berita-2",
+      "published": "02 Desember 2026 09:30",
+      "thumbnail": "https://cdn.theresav.eu/example/news-2.jpg"
+    }
+  ]
+}
+Deskripsi: Fetch official short religious and informational video clips from the Ministry of Religious Affairs (Kemenag). Automatically retrieves 5 pages with 50 items per page.

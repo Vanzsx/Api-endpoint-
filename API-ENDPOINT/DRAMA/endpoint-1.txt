@@ -1,17 +1,33 @@
-Nama API: Drama Search
+Nama API: DrakorKu By Category
 Kategori: DRAMA
-Endpoint URL: /api/drama/search
+Endpoint URL: https://api.theresav.eu/api/drama/drakorku/category
 Method: GET
-Parameter: q (string, wajib) - judul drama
-Contoh Request: /api/drama/search?q=moving
-Contoh Response: {
+Parameter:
+- apikey (string, wajib, header): Your API key
+- category (string, wajib, query): Drama category: Romance, Drama, Comedy, Mystery, Thriller, Historical, Action, Fantasy, Life, Crime, Youth, Melodrama, Supernatural, Horror, Wuxia, Psychological, Adventure, Business, Family, Sci-Fi, Music, Law, Political, Food, Medical, Sports
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/drama/drakorku/category?category=Romance" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
   "status": true,
   "result": [
     {
-      "title": "Moving",
-      "year": 2023,
-      "episodes": 20
+      "title": "Contoh Judul 1",
+      "slug": "contoh-judul-1",
+      "thumbnail": "https://cdn.theresav.eu/example/thumb-1.jpg",
+      "url": "https://theresav.eu/example/contoh-judul-1"
+    },
+    {
+      "title": "Contoh Judul 2",
+      "slug": "contoh-judul-2",
+      "thumbnail": "https://cdn.theresav.eu/example/thumb-2.jpg",
+      "url": "https://theresav.eu/example/contoh-judul-2"
     }
-  ]
+  ],
+  "pagination": {
+    "page": 1,
+    "total": 2
+  }
 }
-Deskripsi: Cari drama berdasarkan judul.
+Deskripsi: Filter Korean dramas by category or genre enum (returns up to 70 items).

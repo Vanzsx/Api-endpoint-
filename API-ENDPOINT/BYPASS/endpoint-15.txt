@@ -1,0 +1,19 @@
+Nama API: Bypass Ouo (ouo.io / ouo.press)
+Kategori: BYPASS
+Endpoint URL: https://api.theresav.eu/api/bypass/ouo
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- url (string, wajib, query): Ouo.io or Ouo.press shortener URL to bypass
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/bypass/ouo?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://example.com/target",
+    "bypassed": "https://example.com/file.zip"
+  }
+}
+Deskripsi: Bypass Ouo.io & Ouo.press shortlinks with anti-ad request interception.

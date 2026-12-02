@@ -1,0 +1,17 @@
+Nama API: Upload — View & Stream
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/upload
+Method: GET
+Parameter:
+- id (string, wajib, query): 4-character file ID or filename
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tools/upload?id=%40%2Fpath%2Fto%2Ffile"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/file.zip",
+    "id": "a1b2"
+  }
+}
+Deskripsi: Stream, view, or download an uploaded file using its 4-character ID or filename.

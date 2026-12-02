@@ -1,0 +1,39 @@
+Nama API: AniBatch — Download
+Kategori: ANIME
+Endpoint URL: https://api.theresav.eu/api/anime/anibatch/download
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- slug (string, wajib, query): Anime slug identifier or play URL
+- episode (string, opsional, query): Episode number (e.g. 1), range (e.g. 1-12), or 'all' for batch download
+- quality (string, opsional, query): Desired video quality filter (e.g. 360p, 480p, 720p, 1080p)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/anime/anibatch/download?slug=contoh&episode=1&quality=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "episode": "Episode 1",
+    "streams": [
+      {
+        "quality": "720p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-720p.mp4"
+      },
+      {
+        "quality": "1080p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-1080p.mp4"
+      }
+    ],
+    "downloads": [
+      {
+        "quality": "720p",
+        "url": "https://cdn.theresav.eu/example/download-720p.mp4"
+      }
+    ]
+  }
+}
+Deskripsi: Retrieve download links or batch download links for an anime title on AniBatch.

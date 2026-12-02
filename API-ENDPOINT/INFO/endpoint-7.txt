@@ -1,0 +1,31 @@
+Nama API: Global Weather Forecast
+Kategori: INFO
+Endpoint URL: https://api.theresav.eu/api/info/weather
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- city (string, opsional, query): City name to search (e.g. Jakarta, Tokyo, London, Bandung)
+- lat (number, opsional, query): Latitude coordinate (optional if city is provided)
+- lon (number, opsional, query): Longitude coordinate (optional if city is provided)
+- days (integer, opsional, query): Number of forecast days (1 to 15, default: 5)
+- locale (string, opsional, query): Language locale (default: id_ID)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/info/weather?city=Jakarta&lat=1&lon=1&days=1&locale=id_ID" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "location": "Jakarta",
+    "temperature": 30,
+    "condition": "Cerah Berawan",
+    "forecast": [
+      {
+        "day": "Rabu",
+        "temperature": 30,
+        "condition": "Cerah Berawan"
+      }
+    ]
+  }
+}
+Deskripsi: Get real-time weather information and multi-day forecast for any city or coordinates worldwide (powered by Xiaomi Weather).

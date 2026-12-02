@@ -1,0 +1,17 @@
+Nama API: ChatILM AI
+Kategori: AI
+Endpoint URL: https://api.theresav.eu/api/ai/chatilm
+Method: GET
+Parameter:
+- apikey (string, wajib, header): API Key for authentication
+- text (string, wajib, query): Prompt or query text
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/ai/chatilm?text=Halo" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": "Ini contoh balasan AI untuk pertanyaanmu.",
+  "sessionId": "contoh-session"
+}
+Deskripsi: Get Islamic-context AI response from ChatILM API.

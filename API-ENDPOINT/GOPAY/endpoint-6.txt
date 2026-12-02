@@ -1,0 +1,21 @@
+Nama API: GoPay & QRIS Status Checker
+Kategori: GOPAY
+Endpoint URL: https://api.theresav.eu/api/gopay/status
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- ref_no (string, wajib, query): Transaction reference ID
+- server_key (string, opsional, query): Midtrans Server Key (optional if connected via /gopay/otp)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/gopay/status?ref_no=contoh-ref&server_key=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "ref_no": "contoh-ref",
+    "status": "pending",
+    "amount": 10000
+  }
+}
+Deskripsi: Check realtime payment settlement status from acquirer using user Midtrans Server Key and transaction reference ID.

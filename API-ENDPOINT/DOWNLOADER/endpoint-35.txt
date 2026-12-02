@@ -1,0 +1,33 @@
+Nama API: UC Drive Downloader
+Kategori: DOWNLOADER
+Endpoint URL: https://api.theresav.eu/api/download/ucdrive
+Method: GET
+Parameter:
+- url (string, wajib, query): UC Drive share URL or ID to download
+- passcode (string, opsional, query): Share passcode (optional)
+- apikey (string, wajib, header): Your API key
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/download/ucdrive?url=https%3A%2F%2Fexample.com&passcode=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Video",
+    "thumbnail": "https://cdn.theresav.eu/example/thumb.jpg",
+    "duration": "00:30",
+    "downloads": [
+      {
+        "quality": "720p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/video-720p.mp4"
+      },
+      {
+        "quality": "1080p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/video-1080p.mp4"
+      }
+    ]
+  }
+}
+Deskripsi: Download files and direct video streams from UC Drive share links (including folder parsing).

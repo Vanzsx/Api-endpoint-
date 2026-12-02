@@ -1,0 +1,21 @@
+Nama API: Spotify Downloader v2
+Kategori: DOWNLOADER
+Endpoint URL: https://api.theresav.eu/api/download/spotify/v2
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- url (string, wajib, query): Spotify track URL (e.g. https://open.spotify.com/track/...)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/download/spotify/v2?url=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4xigPf2sigSPmuFH3qCelB" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Lagu",
+    "artist": "Artis Contoh",
+    "duration": "03:45",
+    "url": "https://cdn.theresav.eu/example/lagu.mp3"
+  }
+}
+Deskripsi: Download Spotify track MP3 and HD cover using Spotidown.

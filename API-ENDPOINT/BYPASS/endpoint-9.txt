@@ -1,0 +1,19 @@
+Nama API: Bypass Izen
+Kategori: BYPASS
+Endpoint URL: https://api.theresav.eu/api/bypass/izen
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- url (string, wajib, query): Short URL to bypass via Izen
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/bypass/izen?url=https%3A%2F%2Fexample.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://example.com/target",
+    "bypassed": "https://example.com/file.zip"
+  }
+}
+Deskripsi: Bypass adlink shorteners via izen.lol with built-in bycf Turnstile Captcha solver.

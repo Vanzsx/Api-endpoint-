@@ -1,0 +1,33 @@
+Nama API: Vidio Search
+Kategori: VIDIO
+Endpoint URL: https://api.theresav.eu/api/vidio/search
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- q (string, wajib, query): -
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/vidio/search?q=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "title": "Contoh Judul 1",
+      "slug": "contoh-judul-1",
+      "thumbnail": "https://cdn.theresav.eu/example/thumb-1.jpg",
+      "url": "https://theresav.eu/example/contoh-judul-1"
+    },
+    {
+      "title": "Contoh Judul 2",
+      "slug": "contoh-judul-2",
+      "thumbnail": "https://cdn.theresav.eu/example/thumb-2.jpg",
+      "url": "https://theresav.eu/example/contoh-judul-2"
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "total": 2
+  }
+}
+Deskripsi: Search videos, films, series, and livestreams on Vidio.com.

@@ -1,0 +1,17 @@
+Nama API: Maker Fake DANA Balance
+Kategori: MAKER
+Endpoint URL: https://api.theresav.eu/api/maker/fake/dana
+Method: GET
+Parameter:
+- amount (string, wajib, query): DANA balance nominal amount (e.g. 50.000 or 1500000)
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/maker/fake/dana?amount=10000"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "balance": "Rp1.000.000",
+    "url": "https://cdn.theresav.eu/example/fake-balance.png"
+  }
+}
+Deskripsi: Generate fake DANA balance screenshot with custom nominal balance amount.

@@ -1,0 +1,23 @@
+Nama API: Generator Email Inbox
+Kategori: TEMPMAIL
+Endpoint URL: https://api.theresav.eu/api/tempmail/generator/email/inbox
+Method: GET
+Parameter:
+- email (string, wajib, query): Email address to check (e.g. user@domain.com)
+- apikey (string, wajib, header): Your API key
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tempmail/generator/email/inbox?email=user%40example.com" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": [
+    {
+      "id": "msg-1",
+      "from": "pengirim@example.com",
+      "subject": "Contoh Subjek Email",
+      "received_at": "02 Desember 2026 10:00"
+    }
+  ]
+}
+Deskripsi: Check a temporary email inbox and display all messages, plain text content, and extracted links.

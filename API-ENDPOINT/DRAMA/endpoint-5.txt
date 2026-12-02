@@ -1,0 +1,39 @@
+Nama API: DrakorKu Stream & Download
+Kategori: DRAMA
+Endpoint URL: https://api.theresav.eu/api/drama/drakorku/stream
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- id (string, wajib, query): Drama title, URL, video ID, or series ID
+- episode (number, opsional, query): Episode number to watch (default: 1)
+- quality (string, opsional, query): Video quality enum: hd, sd
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/drama/drakorku/stream?id=contoh&episode=1&quality=hd" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "title": "Contoh Judul",
+    "episode": "Episode 1",
+    "streams": [
+      {
+        "quality": "720p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-720p.mp4"
+      },
+      {
+        "quality": "1080p",
+        "format": "mp4",
+        "url": "https://cdn.theresav.eu/example/stream-1080p.mp4"
+      }
+    ],
+    "downloads": [
+      {
+        "quality": "720p",
+        "url": "https://cdn.theresav.eu/example/download-720p.mp4"
+      }
+    ]
+  }
+}
+Deskripsi: Resolve streaming MP4 video URL and download link for a drama episode.

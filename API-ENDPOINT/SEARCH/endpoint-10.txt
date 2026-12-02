@@ -1,0 +1,31 @@
+Nama API: Lens Product Intelligence & Describe
+Kategori: SEARCH
+Endpoint URL: https://api.theresav.eu/api/search/lens/describe
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- product (string, wajib, query): Product name or model
+- image (string, opsional, query): Product image URL (optional)
+- category (string, opsional, query): Category enum: general, electronics, fashion, beauty, home, toys, sports, automotive
+- country (string, opsional, query): Country enum: ID, US, GB, SG, MY, JP, AU, CA, DE, FR
+- lang (string, opsional, query): Language enum: id, en, ms, ja, zh, de, es, fr
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/search/lens/describe?product=contoh&image=contoh&category=general&country=ID&lang=id" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "description": "Contoh deskripsi objek yang terdeteksi pada gambar.",
+    "objects": [
+      "sepatu",
+      "tas",
+      "baju"
+    ],
+    "matches": [
+      "https://example.com/produk-1",
+      "https://example.com/produk-2"
+    ]
+  }
+}
+Deskripsi: AI product breakdown: key features, typical price ranges, pros/cons, save tips, and authenticity checks.

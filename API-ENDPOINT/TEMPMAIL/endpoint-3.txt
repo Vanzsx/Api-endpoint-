@@ -1,0 +1,21 @@
+Nama API: Emailnator Message Detail
+Kategori: TEMPMAIL
+Endpoint URL: https://api.theresav.eu/api/tempmail/emailnator/message
+Method: GET
+Parameter:
+- apikey (string, wajib, header): -
+- id (string, wajib, query): Message ID obtained from inbox
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/tempmail/emailnator/message?id=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "from": "pengirim@example.com",
+    "subject": "Contoh Subjek Email",
+    "body": "Ini contoh isi pesan email.",
+    "received_at": "02 Desember 2026 10:00"
+  }
+}
+Deskripsi: Get full content and detail of an Emailnator temporary email message by ID.

@@ -1,0 +1,30 @@
+Nama API: Google Lens Visual Search
+Kategori: SEARCH
+Endpoint URL: https://api.theresav.eu/api/search/lens/visual
+Method: GET
+Parameter:
+- apikey (string, wajib, header): Your API key
+- image (string, wajib, query): Image URL or base64 string
+- country (string, opsional, query): Country enum: ID, US, GB, SG, MY, JP, AU, CA, DE, FR
+- lang (string, opsional, query): Language enum: id, en, ms, ja, zh, de, es, fr
+- moreinfo (string, opsional, query): Optional context or hint
+Contoh Request:
+curl -X GET "https://api.theresav.eu/api/search/lens/visual?image=contoh&country=ID&lang=id&moreinfo=contoh" \
+  -H "x-apikey: YOUR_API_KEY"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "description": "Contoh deskripsi objek yang terdeteksi pada gambar.",
+    "objects": [
+      "sepatu",
+      "tas",
+      "baju"
+    ],
+    "matches": [
+      "https://example.com/produk-1",
+      "https://example.com/produk-2"
+    ]
+  }
+}
+Deskripsi: Perform visual reverse image search using Google Lens to find matching products, media, and source links.

@@ -1,0 +1,24 @@
+Nama API: Sfile.co Uploader
+Kategori: TOOLS
+Endpoint URL: https://api.theresav.eu/api/tools/sfile
+Method: POST
+Parameter:
+- apikey (string, wajib, header): Authentication API Key
+- file (file, wajib, body): File to upload (multipart/form-data, base64, or direct file URL)
+- filename (string, opsional, body): Custom filename (optional)
+- description (string, opsional, body): Optional file description
+Contoh Request:
+curl -X POST "https://api.theresav.eu/api/tools/sfile" \
+  -H "x-apikey: YOUR_API_KEY" \
+  -F "file=@/path/to/file" \
+  -F "filename=@/path/to/file" \
+  -F "description=@/path/to/file"
+Contoh Response:
+{
+  "status": true,
+  "result": {
+    "url": "https://cdn.theresav.eu/example/file.zip",
+    "id": "a1b2"
+  }
+}
+Deskripsi: Upload files to sfile.co (maximum 100MB per file) and receive direct share links.
